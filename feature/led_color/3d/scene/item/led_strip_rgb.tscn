@@ -13,22 +13,22 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
 
 [node name="led_strip_rgb" parent="Size" unique_id=616761647 instance=ExtResource("1_cn34t")]
 
-[node name="lod0_led_rgb_of_strip_cube" parent="Size/led_strip_rgb" index="0" unique_id=1400780361]
+[node name="lod0_led_rgb_of_strip_cube" parent="Size/led_strip_rgb" index="0" unique_id=1403973738]
 surface_material_override/0 = ExtResource("2_80qtg")
 
-[node name="lod3_led_rgb_of_strip_high" parent="Size/led_strip_rgb" index="1" unique_id=925670343]
+[node name="lod3_led_rgb_of_strip_high" parent="Size/led_strip_rgb" index="1" unique_id=1782909947]
 visible = false
 surface_material_override/0 = ExtResource("2_80qtg")
 
-[node name="lod4_led_rgb_of_strip_high_observed" parent="Size/led_strip_rgb" index="2" unique_id=120206188]
+[node name="lod4_led_rgb_of_strip_high_observed" parent="Size/led_strip_rgb" index="2" unique_id=2023118408]
 visible = false
 surface_material_override/0 = ExtResource("2_80qtg")
 
-[node name="lod1_led_rgb_of_strip_low" parent="Size/led_strip_rgb" index="3" unique_id=1205194018]
+[node name="lod1_led_rgb_of_strip_low" parent="Size/led_strip_rgb" index="3" unique_id=1194130306]
 visible = false
 surface_material_override/0 = ExtResource("2_80qtg")
 
-[node name="lod2_led_rgb_of_strip_medium" parent="Size/led_strip_rgb" index="4" unique_id=1145011192]
+[node name="lod2_led_rgb_of_strip_medium" parent="Size/led_strip_rgb" index="4" unique_id=1322407218]
 visible = false
 surface_material_override/0 = ExtResource("2_80qtg")
 

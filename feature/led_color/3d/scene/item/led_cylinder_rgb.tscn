@@ -11,19 +11,19 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
 
 [node name="led_cylinder_rgb_parts" parent="Size" unique_id=1752415593 instance=ExtResource("1_gecnt")]
 
-[node name="led_cylinder_rgb_head" parent="Size/led_cylinder_rgb_parts" index="0" unique_id=202689977]
+[node name="led_cylinder_rgb_head" parent="Size/led_cylinder_rgb_parts" index="0" unique_id=1077150701]
 surface_material_override/0 = ExtResource("2_do41x")
 
-[node name="led_cylinder_rgb_red" parent="Size/led_cylinder_rgb_parts" index="1" unique_id=616962743]
+[node name="led_cylinder_rgb_red" parent="Size/led_cylinder_rgb_parts" index="1" unique_id=1970061359]
 surface_material_override/0 = ExtResource("3_cp4hv")
 
-[node name="led_cylinder_rgb_ground" parent="Size/led_cylinder_rgb_parts" index="2" unique_id=908874733]
+[node name="led_cylinder_rgb_ground" parent="Size/led_cylinder_rgb_parts" index="2" unique_id=1416362587]
 surface_material_override/0 = ExtResource("3_cp4hv")
 
-[node name="led_cylinder_rgb_green" parent="Size/led_cylinder_rgb_parts" index="3" unique_id=291032733]
+[node name="led_cylinder_rgb_green" parent="Size/led_cylinder_rgb_parts" index="3" unique_id=132375606]
 surface_material_override/0 = ExtResource("3_cp4hv")
 
-[node name="led_cylinder_rgb_blue" parent="Size/led_cylinder_rgb_parts" index="4" unique_id=2137358956]
+[node name="led_cylinder_rgb_blue" parent="Size/led_cylinder_rgb_parts" index="4" unique_id=120337407]
 surface_material_override/0 = ExtResource("3_cp4hv")
 
 [editable path="Size/led_cylinder_rgb_parts"]

@@ -24,7 +24,7 @@ surface_material_override/0 = ExtResource("3_4emyc")
 [node name="led_square_rgb2" parent="Size/Mesh" unique_id=327693488 instance=ExtResource("1_4usik")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
 
-[node name="led_square_rgb" parent="Size/Mesh/led_square_rgb2" index="0" unique_id=1693303115]
+[node name="led_square_rgb" parent="Size/Mesh/led_square_rgb2" index="0" unique_id=275396762]
 surface_material_override/0 = ExtResource("2_jgah6")
 
 [editable path="Size/Mesh/led_square_rgb2"]

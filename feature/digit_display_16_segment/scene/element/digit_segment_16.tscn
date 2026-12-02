@@ -67,55 +67,55 @@ set_segment_with_char = NodePath("Code/SensorSetDigit16SegmentWithLetter")
 [node name="digit_seg_16" parent="Mesh" unique_id=1893983504 instance=ExtResource("1_wd6cc")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
 
-[node name="9" parent="Mesh/digit_seg_16" index="0" unique_id=2073127448]
+[node name="9" parent="Mesh/digit_seg_16" index="0" unique_id=1672092726]
 material_override = SubResource("StandardMaterial3D_npwuv")
 
-[node name="7" parent="Mesh/digit_seg_16" index="1" unique_id=1007614228]
+[node name="7" parent="Mesh/digit_seg_16" index="1" unique_id=1298536634]
 material_override = SubResource("StandardMaterial3D_b248j")
 
-[node name="RT" parent="Mesh/digit_seg_16" index="2" unique_id=1122485160]
+[node name="RT" parent="Mesh/digit_seg_16" index="2" unique_id=988505961]
 material_override = SubResource("StandardMaterial3D_jvflq")
 
-[node name="TR" parent="Mesh/digit_seg_16" index="3" unique_id=1412429402]
+[node name="TR" parent="Mesh/digit_seg_16" index="3" unique_id=587934972]
 material_override = SubResource("StandardMaterial3D_jw1ub")
 
-[node name="TL" parent="Mesh/digit_seg_16" index="4" unique_id=41389149]
+[node name="TL" parent="Mesh/digit_seg_16" index="4" unique_id=929959649]
 material_override = SubResource("StandardMaterial3D_78n75")
 
-[node name="LT" parent="Mesh/digit_seg_16" index="5" unique_id=279489911]
+[node name="LT" parent="Mesh/digit_seg_16" index="5" unique_id=408059000]
 material_override = SubResource("StandardMaterial3D_28tf6")
 
-[node name="LD" parent="Mesh/digit_seg_16" index="6" unique_id=1140349777]
+[node name="LD" parent="Mesh/digit_seg_16" index="6" unique_id=1580977442]
 material_override = SubResource("StandardMaterial3D_dahwo")
 
-[node name="DL" parent="Mesh/digit_seg_16" index="7" unique_id=1411642349]
+[node name="DL" parent="Mesh/digit_seg_16" index="7" unique_id=136688356]
 material_override = SubResource("StandardMaterial3D_rjow5")
 
-[node name="1" parent="Mesh/digit_seg_16" index="8" unique_id=1296295616]
+[node name="1" parent="Mesh/digit_seg_16" index="8" unique_id=1756676919]
 material_override = SubResource("StandardMaterial3D_uuwah")
 
-[node name="2" parent="Mesh/digit_seg_16" index="9" unique_id=2097216478]
+[node name="2" parent="Mesh/digit_seg_16" index="9" unique_id=304072741]
 material_override = SubResource("StandardMaterial3D_l3002")
 
-[node name="DR" parent="Mesh/digit_seg_16" index="10" unique_id=624026183]
+[node name="DR" parent="Mesh/digit_seg_16" index="10" unique_id=956612909]
 material_override = SubResource("StandardMaterial3D_2oif7")
 
-[node name="3" parent="Mesh/digit_seg_16" index="11" unique_id=507074480]
+[node name="3" parent="Mesh/digit_seg_16" index="11" unique_id=1214262525]
 material_override = SubResource("StandardMaterial3D_aacty")
 
-[node name="RD" parent="Mesh/digit_seg_16" index="12" unique_id=1948986577]
+[node name="RD" parent="Mesh/digit_seg_16" index="12" unique_id=543192420]
 material_override = SubResource("StandardMaterial3D_jifg4")
 
-[node name="0" parent="Mesh/digit_seg_16" index="13" unique_id=1143712268]
+[node name="0" parent="Mesh/digit_seg_16" index="13" unique_id=135139105]
 material_override = SubResource("StandardMaterial3D_ihyp5")
 
-[node name="6" parent="Mesh/digit_seg_16" index="14" unique_id=1308451757]
+[node name="6" parent="Mesh/digit_seg_16" index="14" unique_id=217822991]
 material_override = SubResource("StandardMaterial3D_x7ny8")
 
-[node name="4" parent="Mesh/digit_seg_16" index="15" unique_id=1393470293]
+[node name="4" parent="Mesh/digit_seg_16" index="15" unique_id=1788929408]
 material_override = SubResource("StandardMaterial3D_482e8")
 
-[node name="8" parent="Mesh/digit_seg_16" index="16" unique_id=550989973]
+[node name="8" parent="Mesh/digit_seg_16" index="16" unique_id=119315670]
 material_override = SubResource("StandardMaterial3D_76t0i")
 
 [node name="Code" type="Node" parent="." unique_id=1098260672]

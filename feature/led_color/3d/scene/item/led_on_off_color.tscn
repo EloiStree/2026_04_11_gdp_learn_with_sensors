@@ -11,13 +11,13 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
 
 [node name="led_forward_rgb" parent="Size" unique_id=1848639744 instance=ExtResource("1_exb7v")]
 
-[node name="led_mono_head" parent="Size/led_forward_rgb" index="0" unique_id=1277026265]
+[node name="led_mono_head" parent="Size/led_forward_rgb" index="0" unique_id=1444322024]
 surface_material_override/0 = ExtResource("2_xoxd3")
 
-[node name="led_mono_minus" parent="Size/led_forward_rgb" index="1" unique_id=43405480]
+[node name="led_mono_minus" parent="Size/led_forward_rgb" index="1" unique_id=1031384185]
 surface_material_override/0 = ExtResource("3_hrn6j")
 
-[node name="led_mono_plus" parent="Size/led_forward_rgb" index="2" unique_id=1151585299]
+[node name="led_mono_plus" parent="Size/led_forward_rgb" index="2" unique_id=1042173614]
 surface_material_override/0 = ExtResource("3_hrn6j")
 
 [editable path="Size/led_forward_rgb"]

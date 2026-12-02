@@ -12,13 +12,13 @@
 
 [node name="LedStripRGB" parent="Mesh" unique_id=683696970 instance=ExtResource("1_5iiqk")]
 
-[node name="lod0_led_rgb_of_strip_cube" parent="Mesh/LedStripRGB/Size/led_strip_rgb" parent_id_path=PackedInt32Array(683696970, 616761647) index="0" unique_id=1400780361]
+[node name="lod0_led_rgb_of_strip_cube" parent="Mesh/LedStripRGB/Size/led_strip_rgb" parent_id_path=PackedInt32Array(683696970, 616761647) index="0" unique_id=1403973738]
 visible = false
 
-[node name="lod3_led_rgb_of_strip_high" parent="Mesh/LedStripRGB/Size/led_strip_rgb" parent_id_path=PackedInt32Array(683696970, 616761647) index="1" unique_id=925670343]
+[node name="lod3_led_rgb_of_strip_high" parent="Mesh/LedStripRGB/Size/led_strip_rgb" parent_id_path=PackedInt32Array(683696970, 616761647) index="1" unique_id=1782909947]
 visible = true
 
-[node name="lod4_led_rgb_of_strip_high_observed" parent="Mesh/LedStripRGB/Size/led_strip_rgb" parent_id_path=PackedInt32Array(683696970, 616761647) index="2" unique_id=120206188]
+[node name="lod4_led_rgb_of_strip_high_observed" parent="Mesh/LedStripRGB/Size/led_strip_rgb" parent_id_path=PackedInt32Array(683696970, 616761647) index="2" unique_id=2023118408]
 visible = true
 
 [node name="MeshInstance3D" parent="Mesh/LedStripRGB/Size/LedAnchor" parent_id_path=PackedInt32Array(683696970, 1211128980) index="0" unique_id=1071139161]

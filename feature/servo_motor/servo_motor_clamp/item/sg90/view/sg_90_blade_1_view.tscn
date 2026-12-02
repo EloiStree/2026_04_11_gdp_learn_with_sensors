@@ -12,7 +12,7 @@ rotation_axis = Vector3(0, 1, 0)
 
 [node name="glb_sg_90" parent="." unique_id=245339774 instance=ExtResource("2_hwg1s")]
 
-[node name="sg_90" parent="glb_sg_90" index="0" unique_id=818834068]
+[node name="sg_90" parent="glb_sg_90" index="0" unique_id=67496615]
 surface_material_override/0 = ExtResource("3_du187")
 
 [node name="BladeAnchor" type="Node3D" parent="." unique_id=372054956]

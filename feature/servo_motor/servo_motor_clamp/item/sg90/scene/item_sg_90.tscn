@@ -15,7 +15,7 @@ surface_material_override/0 = ExtResource("1_es5q3")
 
 [node name="glb_sg_90" parent="." unique_id=415467261 instance=ExtResource("2_qg5rb")]
 
-[node name="sg_90" parent="glb_sg_90" index="0" unique_id=982782000]
+[node name="sg_90" parent="glb_sg_90" index="0" unique_id=67496615]
 surface_material_override/0 = ExtResource("3_sm538")
 
 [editable path="glb_sg_90"]

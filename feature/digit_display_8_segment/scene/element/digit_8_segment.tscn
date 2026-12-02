@@ -16,35 +16,35 @@ set_segment_with_char = NodePath("Code/SensorSetDigit8SegmentWithLetter")
 
 [node name="digit8" parent="Mesh" unique_id=238620264 instance=ExtResource("1_stvtw")]
 
-[node name="0" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1392761100) index="0" unique_id=663727107]
+[node name="0" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1085907840) index="0" unique_id=579546494]
 material_override = ExtResource("2_1iaet")
 surface_material_override/0 = ExtResource("2_1iaet")
 
-[node name="1" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1392761100) index="1" unique_id=190643490]
+[node name="1" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1085907840) index="1" unique_id=1261532970]
 surface_material_override/0 = ExtResource("2_1iaet")
 
-[node name="2" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1392761100) index="2" unique_id=107067808]
+[node name="2" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1085907840) index="2" unique_id=86890226]
 surface_material_override/0 = ExtResource("2_1iaet")
 
-[node name="3" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1392761100) index="3" unique_id=401409079]
+[node name="3" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1085907840) index="3" unique_id=1351831654]
 surface_material_override/0 = ExtResource("2_1iaet")
 
-[node name="5" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1392761100) index="4" unique_id=334916391]
+[node name="5" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1085907840) index="4" unique_id=744280165]
 surface_material_override/0 = ExtResource("2_1iaet")
 
-[node name="7" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1392761100) index="5" unique_id=1933181449]
+[node name="7" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1085907840) index="5" unique_id=632229589]
 surface_material_override/0 = ExtResource("2_1iaet")
 
-[node name="8" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1392761100) index="6" unique_id=2057671142]
+[node name="8" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1085907840) index="6" unique_id=1672369622]
 surface_material_override/0 = ExtResource("2_1iaet")
 
-[node name="9" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1392761100) index="7" unique_id=979367693]
+[node name="9" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1085907840) index="7" unique_id=1741570691]
 surface_material_override/0 = ExtResource("2_1iaet")
 
-[node name="Body" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1392761100) index="8" unique_id=1324680877]
+[node name="Body" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1085907840) index="8" unique_id=685745004]
 surface_material_override/0 = ExtResource("3_rbwy7")
 
-[node name="Pins" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1392761100) index="9" unique_id=491676701]
+[node name="Pins" parent="Mesh/digit8/Digit8" parent_id_path=PackedInt32Array(238620264, 1085907840) index="9" unique_id=1231595004]
 surface_material_override/0 = ExtResource("3_rbwy7")
 
 [node name="Code" type="Node" parent="." unique_id=751922684]

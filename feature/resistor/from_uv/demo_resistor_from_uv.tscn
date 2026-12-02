@@ -22,7 +22,7 @@ albedo_texture = ExtResource("2_5y20j")
 
 [node name="color_resistor_from_uv" parent="." unique_id=1513142937 instance=ExtResource("1_htg8g")]
 
-[node name="ColorResistorUV" parent="color_resistor_from_uv" index="0" unique_id=2138567786]
+[node name="ColorResistorUV" parent="color_resistor_from_uv" index="0" unique_id=2028014017]
 surface_material_override/0 = SubResource("StandardMaterial3D_62ybi")
 
 [node name="SensorResistorByTexture" type="Node" parent="color_resistor_from_uv" unique_id=1614486652]
@@ -33,28 +33,28 @@ metadata/_custom_type_script = "uid://btft6dkocwchm"
 [node name="color_resistor_from_material" parent="." unique_id=1238136183 instance=ExtResource("3_rje4i")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.29833984, 0)
 
-[node name="ColorResistorBody" parent="color_resistor_from_material" index="0" unique_id=577197920]
+[node name="ColorResistorBody" parent="color_resistor_from_material" index="0" unique_id=623116081]
 material_override = ExtResource("4_uo3ky")
 
-[node name="ColorResistorLine1" parent="color_resistor_from_material" index="1" unique_id=364228549]
+[node name="ColorResistorLine1" parent="color_resistor_from_material" index="1" unique_id=83154215]
 material_override = ExtResource("5_ji3lk")
 
-[node name="ColorResistorLine2" parent="color_resistor_from_material" index="2" unique_id=706628045]
+[node name="ColorResistorLine2" parent="color_resistor_from_material" index="2" unique_id=1828984752]
 material_override = ExtResource("6_02nnx")
 
-[node name="ColorResistorLine3" parent="color_resistor_from_material" index="3" unique_id=527681529]
+[node name="ColorResistorLine3" parent="color_resistor_from_material" index="3" unique_id=1562838441]
 material_override = ExtResource("7_uddk1")
 
-[node name="ColorResistorLine4" parent="color_resistor_from_material" index="4" unique_id=1530921030]
+[node name="ColorResistorLine4" parent="color_resistor_from_material" index="4" unique_id=1527693224]
 material_override = ExtResource("8_668sl")
 
-[node name="ColorResistorLine6" parent="color_resistor_from_material" index="5" unique_id=1720469246]
+[node name="ColorResistorLine6" parent="color_resistor_from_material" index="5" unique_id=628717601]
 material_override = ExtResource("9_cwkvo")
 
-[node name="ColorResistorLine7" parent="color_resistor_from_material" index="6" unique_id=2139416391]
+[node name="ColorResistorLine7" parent="color_resistor_from_material" index="6" unique_id=1960821249]
 material_override = ExtResource("10_koyow")
 
-[node name="ColorResistorMetal" parent="color_resistor_from_material" index="7" unique_id=798247577]
+[node name="ColorResistorMetal" parent="color_resistor_from_material" index="7" unique_id=850351390]
 material_override = ExtResource("11_s21sa")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=13225622]
