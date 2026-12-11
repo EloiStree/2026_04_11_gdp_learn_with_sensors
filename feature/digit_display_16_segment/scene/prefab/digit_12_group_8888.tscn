@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bkly0ej3qsd8i"]
 
 [ext_resource type="Script" uid="uid://drrkow075rt0l" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/digit_display_16_segment/script/sensor_several_digit_16.gd" id="1_6xr5b"]
-[ext_resource type="PackedScene" uid="uid://bheiy4pxievpf" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/digit_display_16_segment/scene/element/digit_segment_16.tscn" id="2_a85ts"]
+[ext_resource type="PackedScene" uid="uid://bheiy4pxievpf" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/digit_display_16_segment/scene/prefab/digit_segment_16.tscn" id="2_a85ts"]
 
 [node name="Digit12Group8888" type="Node3D" unique_id=88145442 node_paths=PackedStringArray("digit16_left_right")]
 script = ExtResource("1_6xr5b")

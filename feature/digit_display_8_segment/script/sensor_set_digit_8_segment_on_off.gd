@@ -1,7 +1,6 @@
 class_name SensorSetDigit8SegmentOnOff
 extends Node
 
-
 enum NameOfDigitSegment8 {
 	SEGMENT_0,
 	SEGMENT_1,
@@ -86,8 +85,6 @@ func set_all_at_random():
 		var is_on = randi() % 2 == 0
 		set_on_off_segment(is_on,segment)
 
-
-
 func set_segment_0(is_on:bool):
 	set_on_off_segment(is_on,segment_0)
 
@@ -114,3 +111,33 @@ func set_segment_9(is_on:bool):
 
 func set_segment_dot(is_on:bool):
 	set_on_off_segment(is_on,segment_0)
+
+###
+#Standard segment order: A, B, C, D, E, F, G, DP
+#
+# For byte representation:
+# - Bit 0 = A
+# - Bit 1 = B
+# - Bit 2 = C
+# - Bit 3 = D
+# - Bit 4 = E
+# - Bit 5 = F
+# - Bit 6 = G
+# - Bit 7 = DP
+
+func set_segment_from_a_byte(byte_value: int):
+	set_segment_on_off_with_enum(NameOfDigitSegment8.SEGMENT_8, (byte_value & 0b10000000) != 0)
+	set_segment_on_off_with_enum(NameOfDigitSegment8.SEGMENT_9, (byte_value & 0b01000000) != 0)
+	set_segment_on_off_with_enum(NameOfDigitSegment8.SEGMENT_3, (byte_value & 0b00100000) != 0)
+	set_segment_on_off_with_enum(NameOfDigitSegment8.SEGMENT_2, (byte_value & 0b00010000) != 0)
+	set_segment_on_off_with_enum(NameOfDigitSegment8.SEGMENT_1, (byte_value & 0b00001000) != 0)
+	set_segment_on_off_with_enum(NameOfDigitSegment8.SEGMENT_7, (byte_value & 0b00000100) != 0)
+	set_segment_on_off_with_enum(NameOfDigitSegment8.SEGMENT_5, (byte_value & 0b00000010) != 0)
+	set_segment_on_off_with_enum(NameOfDigitSegment8.SEGMENT_0, (byte_value & 0b00000001) != 0)
+
+func set_segment_from_a_packed_byte_array(byte_array: PackedByteArray):
+	if byte_array.size() > 0:
+		set_segment_from_a_byte(byte_array[0])
+	else:
+		set_all_off()
+	

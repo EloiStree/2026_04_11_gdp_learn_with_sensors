@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://baax2ho8sn154"]
 
 [ext_resource type="Script" uid="uid://dveacwluinajq" path="res://addons/2026_04_11_gdp_learn_with_sensors/global_script/sensor_text_edit_to_signal.gd" id="1_g1dld"]
-[ext_resource type="PackedScene" uid="uid://bheiy4pxievpf" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/digit_display_16_segment/scene/element/digit_segment_16.tscn" id="1_xinfo"]
-[ext_resource type="PackedScene" uid="uid://bkly0ej3qsd8i" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/digit_display_16_segment/scene/element/digit_12_group_8888.tscn" id="3_npwuv"]
+[ext_resource type="PackedScene" uid="uid://bheiy4pxievpf" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/digit_display_16_segment/scene/prefab/digit_segment_16.tscn" id="1_xinfo"]
+[ext_resource type="PackedScene" uid="uid://bkly0ej3qsd8i" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/digit_display_16_segment/scene/prefab/digit_12_group_8888.tscn" id="3_npwuv"]
 
 [node name="DemoDigitSeg16" type="Node3D" unique_id=2082136092]
 

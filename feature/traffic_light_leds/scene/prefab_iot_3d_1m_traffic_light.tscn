@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://bsylnm0u5c0bf"]
+
+[ext_resource type="Script" uid="uid://bjqhnmgoqehkt" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/traffic_light_leds/script/iot_facade_traffic_light_leds.gd" id="1_sltq7"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_upxoi"]
+size = Vector3(1, 0.12011719, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sltq7"]
+albedo_color = Color(1, 0, 0.014577866, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_gc2kj"]
+material = SubResource("StandardMaterial3D_sltq7")
+height = 0.62145996
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vte2m"]
+albedo_color = Color(1, 0.91620094, 0, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_iejkh"]
+material = SubResource("StandardMaterial3D_vte2m")
+height = 0.62145996
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fq4wu"]
+albedo_color = Color(0.020421386, 1, 0, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_barht"]
+material = SubResource("StandardMaterial3D_fq4wu")
+height = 0.62145996
+
+[node name="Prefab Iot 3d Traffic Light" type="Node3D" unique_id=533663004]
+
+[node name="Code" type="Node" parent="." unique_id=1381971144]
+
+[node name="IotFacadeTrafficLightLeds" type="Node" parent="Code" unique_id=367897631]
+script = ExtResource("1_sltq7")
+metadata/_custom_type_script = "uid://bjqhnmgoqehkt"
+
+[node name="Dimension Debugger 1M" type="MeshInstance3D" parent="." unique_id=1680147104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.060058594, 0)
+visible = false
+mesh = SubResource("BoxMesh_upxoi")
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=209349196]
+transform = Transform3D(0.36, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.060058594, 0)
+mesh = SubResource("BoxMesh_upxoi")
+
+[node name="LedRed" type="Node3D" parent="." unique_id=1747169553]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.36402935)
+
+[node name="MeshLedRed" type="MeshInstance3D" parent="LedRed" unique_id=945017973]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0.0751427, 0)
+mesh = SubResource("CylinderMesh_gc2kj")
+
+[node name="LedYellow" type="Node3D" parent="." unique_id=280869187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.1920929e-07)
+
+[node name="MeshLedYellow" type="MeshInstance3D" parent="LedYellow" unique_id=833942772]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0.0751427, 0)
+mesh = SubResource("CylinderMesh_iejkh")
+
+[node name="LedGreen" type="Node3D" parent="." unique_id=1885768523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.31990474)
+
+[node name="MeshLedGreen" type="MeshInstance3D" parent="LedGreen" unique_id=2104875369]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0.0751427, 0)
+mesh = SubResource("CylinderMesh_barht")
+
+[connection signal="on_turn_on_off_led_green" from="Code/IotFacadeTrafficLightLeds" to="LedGreen" method="set_visible"]
+[connection signal="on_turn_on_off_led_red" from="Code/IotFacadeTrafficLightLeds" to="LedRed" method="set_visible"]
+[connection signal="on_turn_on_off_led_yellow" from="Code/IotFacadeTrafficLightLeds" to="LedYellow" method="set_visible"]
