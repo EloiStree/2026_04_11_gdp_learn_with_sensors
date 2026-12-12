@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cuq1fuvajckw4"]
+
+[ext_resource type="ArrayMesh" uid="uid://3k41gbe5cjbp" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/servo_motor/hat_tip/sg90_hat_line/sg90_hat_line.obj" id="1_rg8hn"]
+
+[node name="Sg90HatLine2" type="Node3D" unique_id=2014482803]
+
+[node name="Sg90HatLine" type="MeshInstance3D" parent="." unique_id=2116818782]
+transform = Transform3D(-4.371139e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 0, 0.004636815, 0)
+mesh = ExtResource("1_rg8hn")

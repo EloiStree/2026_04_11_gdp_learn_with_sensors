@@ -6,6 +6,13 @@
 [ext_resource type="Script" uid="uid://dnqeyqvdeff6d" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/digit_display_16_segment/script/sensor_set_digit_16_segment_on_off.gd" id="3_jifg4"]
 [ext_resource type="Script" uid="uid://djq1yeyex6j38" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/digit_display_16_segment/script/sensor_set_digit_16_segment_with_letter.gd" id="4_ihyp5"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kogbp"]
+albedo_color = Color(0.02734375, 0.02734375, 0.02734375, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7gr2c"]
+material = SubResource("StandardMaterial3D_kogbp")
+size = Vector3(0.9265137, 0.34680176, 1.1923828)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_npwuv"]
 albedo_texture = ExtResource("2_8t5a5")
 
@@ -64,6 +71,10 @@ set_segment_with_char = NodePath("Code/SensorSetDigit16SegmentWithLetter")
 
 [node name="Mesh" type="Node3D" parent="." unique_id=1808116136]
 
+[node name="CubeSpot" type="MeshInstance3D" parent="Mesh" unique_id=203387266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.036743164, -0.14593458, 0.015136719)
+mesh = SubResource("BoxMesh_7gr2c")
+
 [node name="digit_seg_16" parent="Mesh" unique_id=1893983504 instance=ExtResource("1_wd6cc")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
 
@@ -120,7 +131,7 @@ material_override = SubResource("StandardMaterial3D_76t0i")
 
 [node name="Code" type="Node" parent="." unique_id=1098260672]
 
-[node name="SensorSetDigit16SegmentOnOff" type="Node" parent="Code" unique_id=893555458 node_paths=PackedStringArray("segment_0", "segment_1", "segment_2", "segment_3", "segment_4", "segment_6", "segment_7", "segment_8", "segment_9", "segment_TL", "segment_TR", "segment_RT", "segment_RD", "segment_DR", "segment_DL", "segment_LD", "segment_LT")]
+[node name="SensorSetDigit16SegmentOnOff" type="Node" parent="Code" unique_id=893555458 node_paths=PackedStringArray("segment_0", "segment_1", "segment_2", "segment_3", "segment_4", "segment_6", "segment_7", "segment_8", "segment_9", "segment_tl", "segment_tr", "segment_rt", "segment_rd", "segment_dr", "segment_dl", "segment_ld", "segment_lt")]
 script = ExtResource("3_jifg4")
 segment_0 = NodePath("../../Mesh/digit_seg_16/0")
 segment_1 = NodePath("../../Mesh/digit_seg_16/1")
@@ -131,14 +142,14 @@ segment_6 = NodePath("../../Mesh/digit_seg_16/6")
 segment_7 = NodePath("../../Mesh/digit_seg_16/7")
 segment_8 = NodePath("../../Mesh/digit_seg_16/8")
 segment_9 = NodePath("../../Mesh/digit_seg_16/9")
-segment_TL = NodePath("../../Mesh/digit_seg_16/TL")
-segment_TR = NodePath("../../Mesh/digit_seg_16/TR")
-segment_RT = NodePath("../../Mesh/digit_seg_16/RT")
-segment_RD = NodePath("../../Mesh/digit_seg_16/RD")
-segment_DR = NodePath("../../Mesh/digit_seg_16/DR")
-segment_DL = NodePath("../../Mesh/digit_seg_16/DL")
-segment_LD = NodePath("../../Mesh/digit_seg_16/LD")
-segment_LT = NodePath("../../Mesh/digit_seg_16/LT")
+segment_tl = NodePath("../../Mesh/digit_seg_16/TL")
+segment_tr = NodePath("../../Mesh/digit_seg_16/TR")
+segment_rt = NodePath("../../Mesh/digit_seg_16/RT")
+segment_rd = NodePath("../../Mesh/digit_seg_16/RD")
+segment_dr = NodePath("../../Mesh/digit_seg_16/DR")
+segment_dl = NodePath("../../Mesh/digit_seg_16/DL")
+segment_ld = NodePath("../../Mesh/digit_seg_16/LD")
+segment_lt = NodePath("../../Mesh/digit_seg_16/LT")
 metadata/_custom_type_script = "uid://dnqeyqvdeff6d"
 
 [node name="SensorSetDigit16SegmentWithLetter" type="Node" parent="Code" unique_id=455666358 node_paths=PackedStringArray("digit16")]
