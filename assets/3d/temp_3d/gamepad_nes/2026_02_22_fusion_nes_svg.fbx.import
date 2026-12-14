@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bqx6l76gfw860"
-path="res://.godot/imported/2024_09_28_FourButtonGamepad.fbx-afb8a183383de4390a819d96eda9838b.scn"
+uid="uid://g0c3vut3iow8"
+path="res://.godot/imported/2026_02_22_fusion_nes_svg.fbx-e27e12b18bd14beed5b7543c37e5476d.scn"
 
 [deps]
 
-source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/2024_09_28_FourButtonGamepad.fbx"
-dest_files=["res://.godot/imported/2024_09_28_FourButtonGamepad.fbx-afb8a183383de4390a819d96eda9838b.scn"]
+source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/gamepad_nes/2026_02_22_fusion_nes_svg.fbx"
+dest_files=["res://.godot/imported/2026_02_22_fusion_nes_svg.fbx-e27e12b18bd14beed5b7543c37e5476d.scn"]
 
 [params]
 

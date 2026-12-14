@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://g0c3vut3iow8"
-path="res://.godot/imported/2026_02_22_fusion_nes_svg.fbx-ca2448eafdfcdc7e28033d8673a4a0d5.scn"
+uid="uid://bvtqt7i4sbw2t"
+path="res://.godot/imported/2024_10_14_BlackSubmarine.fbx-bb686534c47c082447c4b072815abfed.scn"
 
 [deps]
 
-source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/2026_02_22_fusion_nes_svg.fbx"
-dest_files=["res://.godot/imported/2026_02_22_fusion_nes_svg.fbx-ca2448eafdfcdc7e28033d8673a4a0d5.scn"]
+source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/gamepad_arrow_submarine/2024_10_14_BlackSubmarine.fbx"
+dest_files=["res://.godot/imported/2024_10_14_BlackSubmarine.fbx-bb686534c47c082447c4b072815abfed.scn"]
 
 [params]
 

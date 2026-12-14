@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://fpee24yv7yka"
-path="res://.godot/imported/2025_03_26_Quest3Calib.fbx-0279b54d8dd43007a2317ae065835241.scn"
+uid="uid://bqx6l76gfw860"
+path="res://.godot/imported/2024_09_28_DroneGamepad.fbx-22217fc544509b94e6e2903d7383c0b6.scn"
 
 [deps]
 
-source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/2025_03_26_Quest3Calib.fbx"
-dest_files=["res://.godot/imported/2025_03_26_Quest3Calib.fbx-0279b54d8dd43007a2317ae065835241.scn"]
+source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/drone_joystick/2024_09_28_DroneGamepad.fbx"
+dest_files=["res://.godot/imported/2024_09_28_DroneGamepad.fbx-22217fc544509b94e6e2903d7383c0b6.scn"]
 
 [params]
 
