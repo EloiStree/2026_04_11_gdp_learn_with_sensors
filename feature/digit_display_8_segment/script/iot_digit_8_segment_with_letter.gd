@@ -1,10 +1,18 @@
-class_name  SensorSetDigit8SegmentWithLetter
+class_name  IotDigit8SegmentWithLetter
 extends Node
 
 
-@export var digit8:SensorSetDigit8SegmentOnOff
-
-
+@export var digit8:IotDigit8SegmentOnOff
+@export_file("*.txt") var text_image_load_at_ready:String 
+static var char_to_image:Dictionary[String,String]={
+# "0":"""
+# 010
+# 101
+# 010
+# 101
+# 011
+# """,
+}
 
 func set_digit_from_char(char:String):
 	if char in char_to_image:
@@ -112,19 +120,6 @@ func clear_char_image_dictionary():
 	char_to_image.clear()
 
 
-@export_file("*.txt") var text_image_load_at_ready:String 
-
-
-@export var char_to_image:Dictionary[String,String]={
-# "0":"""
-# 010
-# 101
-# 010
-# 101
-# 011
-# """,
-
-}
 
 	
 const IMAGE_OFF:String="""

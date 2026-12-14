@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://hqpxys1runlm"]
+
+[ext_resource type="Material" uid="uid://dq2fclbnrn1pc" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/material/material_joystick_xy_potentiometer.tres" id="1_ts2h7"]
+[ext_resource type="ArrayMesh" uid="uid://cqo58vbjt2n3t" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/3d/joystick_xy_resistor.obj" id="2_lwy60"]
+[ext_resource type="Material" uid="uid://bf1i57x0xlofc" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/material/material_joystick_xy_red.tres" id="3_8sj5f"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_sbtrb"]
+material = ExtResource("3_8sj5f")
+size = Vector3(0.001, 0.0020234375, 0.002)
+
+[node name="JoystickXyResistor_RS" type="Node3D" unique_id=797545806]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="JoystickXyResistor" type="MeshInstance3D" parent="." unique_id=1391445887]
+material_override = ExtResource("1_ts2h7")
+mesh = ExtResource("2_lwy60")
+
+[node name="AnchorPotentiometer" type="Node3D" parent="JoystickXyResistor" unique_id=49067002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2024648e-10, 0.014029678, 0.0013754591)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="JoystickXyResistor/AnchorPotentiometer" unique_id=233274870]
+transform = Transform3D(1, 0, 0, 0, 1.219603, 0, 0, 0, 1, 0, 0, 0)
+mesh = SubResource("BoxMesh_sbtrb")

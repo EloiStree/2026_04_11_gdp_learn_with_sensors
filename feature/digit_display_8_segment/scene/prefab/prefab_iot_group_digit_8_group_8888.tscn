@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://xv0v0itladxo"]
 
-[ext_resource type="Script" uid="uid://ffcngk6kxk7b" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/digit_display_8_segment/script/sensor_several_digit_8.gd" id="1_803ss"]
-[ext_resource type="PackedScene" uid="uid://ccd25l5dy5exi" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/digit_display_8_segment/scene/prefab/digit_8_segment.tscn" id="2_cncjg"]
+[ext_resource type="Script" uid="uid://ffcngk6kxk7b" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/digit_display_8_segment/script/iot_facade_3d_group_of_digit_8_segement.gd" id="1_803ss"]
+[ext_resource type="PackedScene" uid="uid://ccd25l5dy5exi" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/digit_display_8_segment/scene/prefab/prefab_iot_bean_digit_8_segment.tscn" id="2_cncjg"]
 
 [node name="Digit8Group8888" type="Node3D" unique_id=1593668451 node_paths=PackedStringArray("digit8_left_right")]
 script = ExtResource("1_803ss")

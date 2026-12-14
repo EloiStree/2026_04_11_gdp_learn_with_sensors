@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cpvdrh0h53n5d"]
+
+[ext_resource type="PackedScene" uid="uid://b6ul836oxblli" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/scene/prefab/prefab_joystick_x_y_rs.tscn" id="1_h72rq"]
+
+[node name="DemoJoystick" type="Node3D" unique_id=925801030]
+
+[node name="JoystickXyRS" parent="." unique_id=661051267 instance=ExtResource("1_h72rq")]
+
+[node name="IotJoystickXYRotateHatAndResistance" parent="JoystickXyRS/Code" parent_id_path=PackedInt32Array(661051267, 1755453905) index="0" unique_id=2030213540]
+_percent_value_x_11 = -1.0
+_percent_value_y_11 = -0.474
+_resistance_left_right_local_rotation_on_z = 45.0
+_josytick_clamp_rotation_angle = 25.0
+_use_update_for_debug = true
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=779684638]
+transform = Transform3D(0.87175494, 0, 0.48994225, 0, 1, 0, -0.48994225, 0, 0.87175494, 0.021648575, 0.012969971, 0.026167728)
+near = 0.001
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Camera3D" unique_id=1427498959]
+
+[editable path="JoystickXyRS"]
+[editable path="JoystickXyRS/JoystickXyResistor_RS X"]
+[editable path="JoystickXyRS/JoystickXyResistor_RS Y"]

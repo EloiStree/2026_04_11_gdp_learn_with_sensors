@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://b6ul836oxblli"]
+
+[ext_resource type="Script" uid="uid://b52axnwuabgkr" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/script/iot_joystick_x_y_rotate_hat_and_resistance.gd" id="1_0rj70"]
+[ext_resource type="Material" uid="uid://dd0bn6ninetd1" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/material/material_joystick_xy_body_square.tres" id="2_4tuc8"]
+[ext_resource type="ArrayMesh" uid="uid://b3qa4in56pr21" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/3d/joystick_xy_square_body.obj" id="3_lte4u"]
+[ext_resource type="PackedScene" uid="uid://hqpxys1runlm" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/scene/prefab/prefab_joystick_x_y_resistor_rs.tscn" id="4_crg2n"]
+[ext_resource type="ArrayMesh" uid="uid://c3xcrcq15hk2d" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/3d/joystick_xy_inner_pivot.obj" id="5_ecbxx"]
+[ext_resource type="Material" uid="uid://cqdj6pscyyllm" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/material/material_joystick_xy_inner_joystick.tres" id="6_nk0qc"]
+[ext_resource type="PackedScene" uid="uid://ec0uxifdq5nb" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/scene/prefab/prefab_joystick_x_y_cap_rs.tscn" id="7_jbnaq"]
+
+[node name="JoystickXyRS" type="Node3D" unique_id=661051267]
+
+[node name="Code" type="Node" parent="." unique_id=1755453905]
+
+[node name="IotJoystickXYRotateHatAndResistance" type="Node" parent="Code" unique_id=2030213540 node_paths=PackedStringArray("_resistance_anchor_x", "_resistance_anchor_y", "_joystick_center_anchor_x", "_joystick_center_anchor_y")]
+script = ExtResource("1_0rj70")
+_resistance_anchor_x = NodePath("../../JoystickXyResistor_RS X/JoystickXyResistor/AnchorPotentiometer")
+_resistance_anchor_y = NodePath("../../JoystickXyResistor_RS Y/JoystickXyResistor/AnchorPotentiometer")
+_joystick_center_anchor_x = NodePath("../../AnchorCenterRotation/AnchorX")
+_joystick_center_anchor_y = NodePath("../../AnchorCenterRotation/AnchorX/AnchorY")
+_resistance_left_right_local_rotation_on_z = 25.0
+_josytick_clamp_rotation_angle = 25.0
+metadata/_custom_type_script = "uid://b52axnwuabgkr"
+
+[node name="JoystickXySquareBody" type="MeshInstance3D" parent="." unique_id=753216098]
+material_override = ExtResource("2_4tuc8")
+mesh = ExtResource("3_lte4u")
+
+[node name="JoystickXyResistor_RS X" parent="." unique_id=797545806 instance=ExtResource("4_crg2n")]
+transform = Transform3D(1, 0, -1.7484555e-07, 0, 1, 0, 1.7484555e-07, 0, 1, -0.00013136066, -0.006327108, 0.008272803)
+
+[node name="JoystickXyResistor_RS Y" parent="." unique_id=1842532884 instance=ExtResource("4_crg2n")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 0.008213031, -0.00623541, -3.089103e-05)
+
+[node name="AnchorCenterGround" type="Node3D" parent="." unique_id=1064509520]
+
+[node name="AnchorCenterRotation" type="Node3D" parent="." unique_id=1633599353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.007661173, 0)
+
+[node name="AnchorX" type="Node3D" parent="AnchorCenterRotation" unique_id=979046776]
+
+[node name="AnchorY" type="Node3D" parent="AnchorCenterRotation/AnchorX" unique_id=1511367475]
+
+[node name="JoystickXyInnerPivot" type="MeshInstance3D" parent="AnchorCenterRotation/AnchorX/AnchorY" unique_id=1900643736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.00030807126, 0)
+mesh = ExtResource("5_ecbxx")
+surface_material_override/0 = ExtResource("6_nk0qc")
+
+[node name="JoystickXyCapRS" parent="AnchorCenterRotation/AnchorX/AnchorY" unique_id=1439678836 instance=ExtResource("7_jbnaq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0042466894, 0)
+
+[editable path="JoystickXyResistor_RS X"]
+[editable path="JoystickXyResistor_RS Y"]
