@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dcjowb4hjs71i"
-path="res://.godot/imported/laser_cut_bull_bit.glb-1f2dcef7f472b84854a6c8c9e716269f.scn"
+path="res://.godot/imported/laser_cut_bull_bit.glb-918ce5d510a20e9063dc73b6e9544008.scn"
 
 [deps]
 
-source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/bullbit/3d/laser_cut_bull_bit.glb"
-dest_files=["res://.godot/imported/laser_cut_bull_bit.glb-1f2dcef7f472b84854a6c8c9e716269f.scn"]
+source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/car_servo_bullbit/3d/laser_cut_bull_bit.glb"
+dest_files=["res://.godot/imported/laser_cut_bull_bit.glb-918ce5d510a20e9063dc73b6e9544008.scn"]
 
 [params]
 
