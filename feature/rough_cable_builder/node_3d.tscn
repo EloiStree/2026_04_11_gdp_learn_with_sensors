@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c8c6nem0l1b6"]
+
+[ext_resource type="ArrayMesh" uid="uid://dt42y0nsvwnf7" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/micro_bit_female_connector/MicroBitConnectorFemaleUp.obj" id="1_37ckw"]
+[ext_resource type="ArrayMesh" uid="uid://c2jo3xlpn22t4" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/micro_bit_female_connector/MicroBitConnectorFemaleHorizontal.obj" id="2_oxqjr"]
+
+[node name="Node3D" type="Node3D" unique_id=928398749]
+
+[node name="MicroBitConnectorFemaleUp" type="MeshInstance3D" parent="." unique_id=2062440610]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13195002, 0, 0.76192594)
+mesh = ExtResource("1_37ckw")
+
+[node name="MicroBitConnectorFemaleHorizontal" type="MeshInstance3D" parent="." unique_id=555320907]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -71.010086, 0, 16.132122)
+mesh = ExtResource("2_oxqjr")

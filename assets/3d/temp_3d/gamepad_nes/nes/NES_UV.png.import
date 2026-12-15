@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://do1p5eaivdrgx"
-path="res://.godot/imported/NES_UV.png-eed7cac6907562bf0b3703db5c7f705f.ctex"
+path="res://.godot/imported/NES_UV.png-0739b7f200f9086ca27797008a5f7ff8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/controller/nes/NES_UV.png"
-dest_files=["res://.godot/imported/NES_UV.png-eed7cac6907562bf0b3703db5c7f705f.ctex"]
+source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/gamepad_nes/nes/NES_UV.png"
+dest_files=["res://.godot/imported/NES_UV.png-0739b7f200f9086ca27797008a5f7ff8.ctex"]
 
 [params]
 

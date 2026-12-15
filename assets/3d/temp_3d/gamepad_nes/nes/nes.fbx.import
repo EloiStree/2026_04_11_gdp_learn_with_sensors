@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cn50ffgqlnn1m"
-path="res://.godot/imported/nes.fbx-35a42a3e422a7e607273ff8d791861e1.scn"
+path="res://.godot/imported/nes.fbx-cc546beca920d20464a756a55eecdeb7.scn"
 
 [deps]
 
-source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/controller/nes/nes.fbx"
-dest_files=["res://.godot/imported/nes.fbx-35a42a3e422a7e607273ff8d791861e1.scn"]
+source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/gamepad_nes/nes/nes.fbx"
+dest_files=["res://.godot/imported/nes.fbx-cc546beca920d20464a756a55eecdeb7.scn"]
 
 [params]
 

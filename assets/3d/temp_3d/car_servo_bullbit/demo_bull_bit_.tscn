@@ -229,78 +229,78 @@ shadow_mesh = SubResource("ArrayMesh_6k1qf")
 
 [node name="laser_cut_bull_bit" parent="SizeMultiplicator" unique_id=316937581 instance=ExtResource("1_gmpny")]
 
-[node name="BullBitBack" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="0" unique_id=1256229269]
+[node name="BullBitBack" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="0" unique_id=1607572503]
 material_override = ExtResource("2_nde6h")
 
-[node name="BullBitBladeBack" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="1" unique_id=1963868043]
+[node name="BullBitBladeBack" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="1" unique_id=1343247970]
 transform = Transform3D(10.805, 0, 0, 0, 10, 0, 0, 0, 10, 0.8292626, 1.2481594, 0)
 visible = false
 material_override = ExtResource("2_nde6h")
 
-[node name="BullBitBladeDown" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="2" unique_id=1473336269]
+[node name="BullBitBladeDown" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="2" unique_id=1421069283]
 transform = Transform3D(10.805, 0, 0, 0, 10, 0, 0, 0, 10, 0.8292626, 1.2481594, 0)
 visible = false
 material_override = ExtResource("2_nde6h")
 
-[node name="BullBitBladeLeft" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="3" unique_id=316924231]
+[node name="BullBitBladeLeft" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="3" unique_id=1015220467]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -0.86862564, 1.2481594, 0)
 visible = false
 material_override = ExtResource("2_nde6h")
 
-[node name="BullBitBladeRight" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="4" unique_id=1551793253]
+[node name="BullBitBladeRight" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="4" unique_id=1927588903]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 2.6813507, 1.2481594, 0)
 visible = false
 material_override = ExtResource("2_nde6h")
 
-[node name="BullBitDown" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="5" unique_id=946474862]
+[node name="BullBitDown" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="5" unique_id=1725238748]
 material_override = ExtResource("2_nde6h")
 
-[node name="BullBitFront" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="6" unique_id=2086928814]
+[node name="BullBitFront" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="6" unique_id=773563200]
 material_override = ExtResource("2_nde6h")
 
-[node name="BullBitLeft" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="7" unique_id=1630443958]
+[node name="BullBitLeft" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="7" unique_id=1344047866]
 material_override = ExtResource("2_nde6h")
 
-[node name="BullBitRight" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="8" unique_id=1722807516]
+[node name="BullBitRight" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="8" unique_id=171128703]
 material_override = ExtResource("2_nde6h")
 
-[node name="BullBitSpaceCircle" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="9" unique_id=178628471]
+[node name="BullBitSpaceCircle" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="9" unique_id=1237284242]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -0.15996933, 0, 0)
 material_override = ExtResource("2_nde6h")
 
-[node name="BullBitSpaceCircle2" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="10" unique_id=764408083]
+[node name="BullBitSpaceCircle2" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="10" unique_id=1558573914]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -0.5521965, 0, 0)
 material_override = ExtResource("2_nde6h")
 
-[node name="BullBitTop" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="11" unique_id=1998649662]
+[node name="BullBitTop" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="11" unique_id=443267692]
 material_override = ExtResource("2_nde6h")
 
-[node name="BullBitWheelLeft" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="12" unique_id=302173668]
+[node name="BullBitWheelLeft" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="12" unique_id=2051687760]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -2.785573, 2.048843, 0)
 visible = false
 material_override = ExtResource("3_grby2")
 
-[node name="BullBitWheeRight" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="13" unique_id=731007564]
+[node name="BullBitWheeRight" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="13" unique_id=2135921734]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 2.4637604, 2.048843, 0)
 visible = false
 material_override = ExtResource("3_grby2")
 
-[node name="HexagoneSpace1" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="14" unique_id=582518234]
+[node name="HexagoneSpace1" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="14" unique_id=1959220597]
 material_override = ExtResource("4_ktkvd")
 
-[node name="HexagoneSpace2" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="15" unique_id=1139022544]
+[node name="HexagoneSpace2" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="15" unique_id=169523989]
 material_override = ExtResource("4_ktkvd")
 
-[node name="HexagoneSpace3" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="16" unique_id=1541359597]
+[node name="HexagoneSpace3" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="16" unique_id=657350712]
 material_override = ExtResource("4_ktkvd")
 
-[node name="StabiloShape" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="17" unique_id=14243982]
+[node name="StabiloShape" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="17" unique_id=1361834919]
 material_override = ExtResource("5_8hp0m")
 
-[node name="StabiloShapeDown" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="18" unique_id=1509527021]
+[node name="StabiloShapeDown" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="18" unique_id=2101513159]
 material_override = ExtResource("2_nde6h")
 
-[node name="StabiloShapeUp" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1202482729) index="19" unique_id=2094797087]
+[node name="StabiloShapeUp" parent="SizeMultiplicator/laser_cut_bull_bit/bull_bit" parent_id_path=PackedInt32Array(316937581, 1619354549) index="19" unique_id=1526910950]
 material_override = ExtResource("2_nde6h")
 
 [node name="BladeRotationAnchor" type="Node3D" parent="SizeMultiplicator/laser_cut_bull_bit" unique_id=512612749]
