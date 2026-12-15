@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cx7p60spbxijb"
+path="res://.godot/imported/L298N.obj-04d9767f4e53c98d9f0f50a6fb898525.mesh"
+
+[deps]
+
+files=["res://.godot/imported/L298N.obj-04d9767f4e53c98d9f0f50a6fb898525.mesh"]
+
+source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/motor_driver_l298n/L298N.obj"
+dest_files=["res://.godot/imported/L298N.obj-04d9767f4e53c98d9f0f50a6fb898525.mesh", "res://.godot/imported/L298N.obj-04d9767f4e53c98d9f0f50a6fb898525.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
