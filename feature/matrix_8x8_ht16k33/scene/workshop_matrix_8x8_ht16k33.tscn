@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://bndogj5c8qb6d"]
+
+[ext_resource type="Script" uid="uid://dod48dggiut87" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/matrix_8x8_ht16k33/script/iot_facade_3d_matrix_leds_8x8.gd" id="1_5mem1"]
+[ext_resource type="Texture2D" uid="uid://hxynk8afqcab" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/matrix_8x8_ht16k33/3d/module_matrix_8x8_ht16k33_texture_uv.png" id="1_6syek"]
+[ext_resource type="Script" uid="uid://bdhevas2mj3ba" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/matrix_8x8_ht16k33/script/iot_matrix_8x8_change_leds_texture_on_material.gd" id="1_hu8rn"]
+[ext_resource type="ArrayMesh" uid="uid://c7jsbrp1gvr5d" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/matrix_8x8_ht16k33/3d/module_matrix_8x8_ht16k33.obj" id="2_hu8rn"]
+[ext_resource type="ArrayMesh" uid="uid://comqldilu6p0f" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/matrix_8x8_ht16k33/3d/module_matrix_8x8_ht16k33_light_plane.obj" id="3_5mem1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cvoh7"]
+shading_mode = 0
+albedo_texture = ExtResource("1_6syek")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_024x4"]
+shading_mode = 0
+albedo_color = Color(0.66796875, 0.66796875, 0.66796875, 1)
+
+[node name="WorkshopMatrix8x8Ht16k33" type="Node3D" unique_id=1946893087]
+script = ExtResource("1_5mem1")
+metadata/_custom_type_script = "uid://dod48dggiut87"
+
+[node name="MatrixLeds8x8HT16k33" type="Node3D" parent="." unique_id=272542284]
+script = ExtResource("1_5mem1")
+
+[node name="Code" type="Node" parent="MatrixLeds8x8HT16k33" unique_id=1225544574]
+
+[node name="IotMatrix8x8ChangeLedsTextureOnMaterial" type="Node" parent="MatrixLeds8x8HT16k33/Code" unique_id=542926164 node_paths=PackedStringArray("_target_mesh_instance")]
+script = ExtResource("1_hu8rn")
+_target_mesh_instance = NodePath("../../ModuleMatrix8x8Ht16k33PlaneLight")
+_leds_color_in_texture_off = Color(0.6328125, 0.6328125, 0.6328125, 1)
+_set_with_random_value_at_ready = true
+metadata/_custom_type_script = "uid://bdhevas2mj3ba"
+
+[node name="ModuleMatrix8x8Ht16k33" type="MeshInstance3D" parent="MatrixLeds8x8HT16k33" unique_id=591212329]
+material_override = SubResource("StandardMaterial3D_cvoh7")
+mesh = ExtResource("2_hu8rn")
+
+[node name="ModuleMatrix8x8Ht16k33PlaneLight" type="MeshInstance3D" parent="MatrixLeds8x8HT16k33" unique_id=1890488143]
+material_override = SubResource("StandardMaterial3D_024x4")
+mesh = ExtResource("3_5mem1")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=859190561]
+transform = Transform3D(1, 0, 0, 0, 0.5184362, 0.8551163, 0, -0.8551163, 0.5184362, 0, 0.013321938, 0)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1888167530]
+transform = Transform3D(1, 0, 0, 0, 0.7285961, 0.68494356, 0, -0.68494356, 0.7285961, 0, 0.043673694, 0.053754717)
+current = true
+near = 0.001
+
+[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="." unique_id=1181905612]
+transform = Transform3D(0.67749184, 0, -0.7355303, -0.13048793, 0.98413765, -0.12019154, 0.72386307, 0.17740661, 0.66674525, 0, 0, -0.052568745)
+
+[connection signal="on_packed_byte_array_set_request" from="." to="MatrixLeds8x8HT16k33/Code/IotMatrix8x8ChangeLedsTextureOnMaterial" method="set_texture_with_packed_byte_array"]
+[connection signal="on_text_image_set_request" from="." to="MatrixLeds8x8HT16k33/Code/IotMatrix8x8ChangeLedsTextureOnMaterial" method="set_from_text_image"]
+[connection signal="on_packed_byte_array_set_request" from="MatrixLeds8x8HT16k33" to="MatrixLeds8x8HT16k33/Code/IotMatrix8x8ChangeLedsTextureOnMaterial" method="set_texture_with_packed_byte_array"]
+[connection signal="on_text_image_set_request" from="MatrixLeds8x8HT16k33" to="MatrixLeds8x8HT16k33/Code/IotMatrix8x8ChangeLedsTextureOnMaterial" method="set_from_text_image"]
