@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://b6ul836oxblli"]
 
-[ext_resource type="Script" uid="uid://b52axnwuabgkr" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/script/iot_joystick_x_y_rotate_hat_and_resistance.gd" id="1_0rj70"]
-[ext_resource type="Material" uid="uid://dd0bn6ninetd1" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/material/material_joystick_xy_body_square.tres" id="2_4tuc8"]
-[ext_resource type="ArrayMesh" uid="uid://b3qa4in56pr21" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/3d/joystick_xy_square_body.obj" id="3_lte4u"]
-[ext_resource type="PackedScene" uid="uid://hqpxys1runlm" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/scene/prefab/prefab_joystick_x_y_resistor_rs.tscn" id="4_crg2n"]
-[ext_resource type="ArrayMesh" uid="uid://c3xcrcq15hk2d" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/3d/joystick_xy_inner_pivot.obj" id="5_ecbxx"]
-[ext_resource type="Material" uid="uid://cqdj6pscyyllm" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/material/material_joystick_xy_inner_joystick.tres" id="6_nk0qc"]
-[ext_resource type="PackedScene" uid="uid://ec0uxifdq5nb" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/scene/prefab/prefab_joystick_x_y_cap_rs.tscn" id="7_jbnaq"]
+[ext_resource type="Script" uid="uid://b52axnwuabgkr" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_cap_x_y/script/iot_joystick_x_y_rotate_hat_and_resistance.gd" id="1_0rj70"]
+[ext_resource type="Material" uid="uid://dd0bn6ninetd1" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_cap_x_y/material/material_joystick_xy_body_square.tres" id="2_4tuc8"]
+[ext_resource type="ArrayMesh" uid="uid://b3qa4in56pr21" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_cap_x_y/3d/joystick_xy_square_body.obj" id="3_lte4u"]
+[ext_resource type="PackedScene" uid="uid://hqpxys1runlm" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_cap_x_y/scene/prefab/prefab_joystick_x_y_resistor_rs.tscn" id="4_crg2n"]
+[ext_resource type="ArrayMesh" uid="uid://c3xcrcq15hk2d" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_cap_x_y/3d/joystick_xy_inner_pivot.obj" id="5_ecbxx"]
+[ext_resource type="Material" uid="uid://cqdj6pscyyllm" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_cap_x_y/material/material_joystick_xy_inner_joystick.tres" id="6_nk0qc"]
+[ext_resource type="PackedScene" uid="uid://ec0uxifdq5nb" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_cap_x_y/scene/prefab/prefab_joystick_x_y_cap_rs.tscn" id="7_jbnaq"]
 
 [node name="JoystickXyRS" type="Node3D" unique_id=661051267]
 

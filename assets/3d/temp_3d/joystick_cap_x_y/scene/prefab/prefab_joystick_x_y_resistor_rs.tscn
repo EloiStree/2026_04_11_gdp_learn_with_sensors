@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://hqpxys1runlm"]
 
-[ext_resource type="Material" uid="uid://dq2fclbnrn1pc" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/material/material_joystick_xy_potentiometer.tres" id="1_ts2h7"]
-[ext_resource type="ArrayMesh" uid="uid://cqo58vbjt2n3t" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/3d/joystick_xy_resistor.obj" id="2_lwy60"]
-[ext_resource type="Material" uid="uid://bf1i57x0xlofc" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/material/material_joystick_xy_red.tres" id="3_8sj5f"]
+[ext_resource type="Material" uid="uid://dq2fclbnrn1pc" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_cap_x_y/material/material_joystick_xy_potentiometer.tres" id="1_ts2h7"]
+[ext_resource type="ArrayMesh" uid="uid://cqo58vbjt2n3t" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_cap_x_y/3d/joystick_xy_resistor.obj" id="2_lwy60"]
+[ext_resource type="Material" uid="uid://bf1i57x0xlofc" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_cap_x_y/material/material_joystick_xy_red.tres" id="3_8sj5f"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_sbtrb"]
 material = ExtResource("3_8sj5f")

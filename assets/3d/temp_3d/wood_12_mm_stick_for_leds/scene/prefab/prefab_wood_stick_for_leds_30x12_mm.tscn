@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://clqdca8wb0lcx"]
+
+[ext_resource type="Material" uid="uid://dffm17131igs6" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/wood_12_mm_stick_for_leds/material_wood_stick_for_leds_default_color.tres" id="1_aa6e4"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_0s2kn"]
+material = ExtResource("1_aa6e4")
+size = Vector3(0.012, 0.012, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ld5vu"]
+size = Vector3(0.012, 0.012, 0.3)
+
+[node name="PrefabWoodStickForLeds30x12Mm" type="Node3D" unique_id=207865300]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=539693111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.15020676)
+mesh = SubResource("BoxMesh_0s2kn")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1724654613]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.15020676)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=482240210]
+shape = SubResource("BoxShape3D_ld5vu")

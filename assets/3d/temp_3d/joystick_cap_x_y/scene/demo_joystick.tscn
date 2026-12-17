@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cpvdrh0h53n5d"]
 
-[ext_resource type="PackedScene" uid="uid://b6ul836oxblli" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/cap_xy_joystick/scene/prefab/prefab_joystick_x_y_rs.tscn" id="1_h72rq"]
+[ext_resource type="PackedScene" uid="uid://b6ul836oxblli" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_cap_x_y/scene/prefab/prefab_joystick_x_y_rs.tscn" id="1_h72rq"]
 
 [node name="DemoJoystick" type="Node3D" unique_id=925801030]
 

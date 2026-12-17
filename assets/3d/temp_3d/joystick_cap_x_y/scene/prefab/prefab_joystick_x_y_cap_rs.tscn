@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ec0uxifdq5nb"]
+
+[ext_resource type="ArrayMesh" uid="uid://bfo4ljn4muy8w" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_cap_x_y/3d/joystick_xy_cap.obj" id="1_wv11w"]
+[ext_resource type="Material" uid="uid://dwbxarlnfcga6" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_cap_x_y/material/material_joystick_xy_hat.tres" id="2_g0lca"]
+
+[node name="JoystickXyCapRS" type="Node3D" unique_id=1439678836]
+
+[node name="JoystickXyCap" type="MeshInstance3D" parent="." unique_id=1676854254]
+mesh = ExtResource("1_wv11w")
+surface_material_override/0 = ExtResource("2_g0lca")

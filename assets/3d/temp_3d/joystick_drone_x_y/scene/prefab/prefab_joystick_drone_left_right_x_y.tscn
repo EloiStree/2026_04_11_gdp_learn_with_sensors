@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bxyx5yj7ght71"]
+
+[ext_resource type="Script" uid="uid://cuxtiukq1q5ic" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_drone_x_y/script/iot_facade_3d_left_right_joystick_drone_x_y.gd" id="1_uhucg"]
+[ext_resource type="PackedScene" uid="uid://dhpga4l32jlbg" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_drone_x_y/scene/prefab/prefab_joystick_drone_x_y.tscn" id="2_3th0i"]
+
+[node name="JosytickDroneLeftRight" type="Node3D" unique_id=2047689167]
+script = ExtResource("1_uhucg")
+
+[node name="JoystickDroneXYLeft" parent="." unique_id=1751137947 instance=ExtResource("2_3th0i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05, 0, 0)
+
+[node name="JoystickDroneXYRight" parent="." unique_id=770298331 instance=ExtResource("2_3th0i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0, 0)
+
+[connection signal="on_joystick_left_x_y_updated" from="." to="JoystickDroneXYLeft" method="set_joystick_x_y"]
+[connection signal="on_joystick_right_x_y_updated" from="." to="JoystickDroneXYRight" method="set_joystick_x_y"]

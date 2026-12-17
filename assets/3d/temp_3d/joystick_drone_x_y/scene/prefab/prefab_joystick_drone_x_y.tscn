@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://dhpga4l32jlbg"]
+
+[ext_resource type="Material" uid="uid://dlvnxy044ow3l" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_drone_x_y/material/material_joystick_drone_holder_default.tres" id="1_k72v7"]
+[ext_resource type="ArrayMesh" uid="uid://xmtam5a3115c" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_drone_x_y/3d/joystick_holder.obj" id="1_lu47e"]
+[ext_resource type="Script" uid="uid://hje1h35kvn5b" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_drone_x_y/script/iot_joystick_drone_x_y_set_rotation_anchor.gd" id="1_m8242"]
+[ext_resource type="Script" uid="uid://2j6ml8httl0u" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_drone_x_y/script/iot_facade_3d_joystick_drone_x_y.gd" id="1_nyaky"]
+[ext_resource type="ArrayMesh" uid="uid://dpambnehnpwb2" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_drone_x_y/3d/joystick_horizontal.obj" id="2_smys3"]
+[ext_resource type="Material" uid="uid://cccbhbjjvve24" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_drone_x_y/material/material_joystick_drone_horizontal_default.tres" id="3_m8242"]
+[ext_resource type="ArrayMesh" uid="uid://p8krv5bsobkw" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_drone_x_y/3d/joystick_finger.obj" id="3_uxnq0"]
+[ext_resource type="ArrayMesh" uid="uid://c7dh0yr1c7nun" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_drone_x_y/3d/joystick_vertical.obj" id="4_c1j5p"]
+[ext_resource type="Material" uid="uid://bvsu0tbfuajvp" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_drone_x_y/material/material_joystick_drone_figner_tip_default.tres" id="5_nyaky"]
+[ext_resource type="Material" uid="uid://55pmut0grqwt" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/joystick_drone_x_y/material/material_joystick_drone_vertical_default.tres" id="7_e7fdr"]
+
+[node name="JoystickDroneXY" type="Node3D" unique_id=1751137947]
+script = ExtResource("1_nyaky")
+metadata/_custom_type_script = "uid://2j6ml8httl0u"
+
+[node name="Node" type="Node" parent="." unique_id=948194639]
+
+[node name="IotJoystickDroneXYSetRotationAnchor" type="Node" parent="Node" unique_id=1446853408 node_paths=PackedStringArray("_rotation_anchor_vertical", "_rotation_anchor_horizontal")]
+script = ExtResource("1_m8242")
+_rotation_anchor_vertical = NodePath("../../RootRotationVertical/AnchorRotationVertical")
+_rotation_anchor_horizontal = NodePath("../../RootRotationVertical/AnchorRotationVertical/AnchorRotationHorizontal")
+metadata/_custom_type_script = "uid://hje1h35kvn5b"
+
+[node name="JoystickHolder" type="MeshInstance3D" parent="." unique_id=1053154286]
+material_override = ExtResource("1_k72v7")
+mesh = ExtResource("1_lu47e")
+
+[node name="RootRotationVertical" type="Node3D" parent="." unique_id=1195095654]
+
+[node name="AnchorRotationVertical" type="Node3D" parent="RootRotationVertical" unique_id=138822392]
+
+[node name="AnchorRotationHorizontal" type="Node3D" parent="RootRotationVertical/AnchorRotationVertical" unique_id=754920452]
+transform = Transform3D(1, 0, 0, 0, 1, 2.1175824e-22, 0, 2.1175824e-22, 1, 0, 0.0019169709, 1.9417614e-25)
+
+[node name="OffsetMesh" type="Node3D" parent="RootRotationVertical/AnchorRotationVertical/AnchorRotationHorizontal" unique_id=1830664738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.001, 2.1175825e-25)
+
+[node name="JoystickHorizontal" type="MeshInstance3D" parent="RootRotationVertical/AnchorRotationVertical/AnchorRotationHorizontal/OffsetMesh" unique_id=1063870348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0012132702, 0)
+material_override = ExtResource("3_m8242")
+mesh = ExtResource("2_smys3")
+
+[node name="JoystickFingerTip" type="MeshInstance3D" parent="RootRotationVertical/AnchorRotationVertical/AnchorRotationHorizontal/OffsetMesh" unique_id=1666653072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0012132702, 0)
+material_override = ExtResource("5_nyaky")
+mesh = ExtResource("3_uxnq0")
+
+[node name="JoystickVertical" type="MeshInstance3D" parent="RootRotationVertical/AnchorRotationVertical" unique_id=499254509]
+material_override = ExtResource("7_e7fdr")
+mesh = ExtResource("4_c1j5p")
+
+[connection signal="on_joystick_x_y_updated" from="." to="Node/IotJoystickDroneXYSetRotationAnchor" method="set_rotation_anchor_with_x_y_11"]
