@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dp4pmy4q4ea4c"]
+
+[ext_resource type="Script" uid="uid://btt3hoordg3o3" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/micro_bit_leds_and_shape/leds_5x5/script/iot_micro_bit_set_5x5_leds_texture.gd" id="1_acom7"]
+[ext_resource type="ArrayMesh" uid="uid://bh1mefeorjrh8" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/micro_bit_leds_and_shape/leds_5x5/micro_bit_leds_5x5.obj" id="2_3gjal"]
+[ext_resource type="ArrayMesh" uid="uid://cpcojinr8p1ao" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/micro_bit_leds_and_shape/leds_5x5/micro_bit_leds_5x5_lead.obj" id="3_2fx6y"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_muw4l"]
+shading_mode = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2pxdx"]
+shading_mode = 0
+albedo_color = Color(1, 0, 0.18977356, 1)
+
+[node name="MicroBitLeds5x5" type="Node3D" unique_id=155641492]
+
+[node name="Code" type="Node" parent="." unique_id=1157746889]
+
+[node name="IotMicroBitSet5x5LedsTexture" type="Node" parent="Code" unique_id=1865166210 node_paths=PackedStringArray("_mesh_to_affect")]
+script = ExtResource("1_acom7")
+_mesh_to_affect = NodePath("../../MicroBitLeds5x5Mesh")
+_material_to_duplicate = SubResource("StandardMaterial3D_muw4l")
+metadata/_custom_type_script = "uid://btt3hoordg3o3"
+
+[node name="MicroBitLeds5x5Mesh" type="MeshInstance3D" parent="." unique_id=1420890664]
+material_override = SubResource("StandardMaterial3D_2pxdx")
+mesh = ExtResource("2_3gjal")
+
+[node name="MicroBitLeds5x5Lead" type="MeshInstance3D" parent="." unique_id=297496327]
+mesh = ExtResource("3_2fx6y")

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dy8hswnukpf4i"]
+
+[ext_resource type="PackedScene" uid="uid://buoneda30mkud" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/micro_bit_leds_and_shape/micro_bit_shape/prefab/prefab_micro_bit_shape.tscn" id="1_1e1k2"]
+[ext_resource type="Script" uid="uid://ljfh16nk6rmo" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/micro_bit_leds_and_shape/script/iot_facade_3d_set_micro_bit_leds_5x5.gd" id="1_fi02i"]
+[ext_resource type="PackedScene" uid="uid://dp4pmy4q4ea4c" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/micro_bit_leds_and_shape/leds_5x5/prefab/prefab_micro_bit_leds_5x5.tscn" id="2_fi02i"]
+
+[node name="MicroBitShapeAndLeds5x5" type="Node3D" unique_id=1634930241]
+script = ExtResource("1_fi02i")
+metadata/_custom_type_script = "uid://ljfh16nk6rmo"
+
+[node name="MicroBitShape" parent="." unique_id=1963090164 instance=ExtResource("1_1e1k2")]
+
+[node name="MicroBitLeds5x5" parent="." unique_id=155641492 instance=ExtResource("2_fi02i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.017239079, 0, -0.011095371)
+
+[connection signal="on_boolean_array_to_set" from="." to="MicroBitLeds5x5/Code/IotMicroBitSet5x5LedsTexture" method="set_array_with_boolean"]
+[connection signal="on_color_array_to_set" from="." to="MicroBitLeds5x5/Code/IotMicroBitSet5x5LedsTexture" method="set_array_with_colors"]
+[connection signal="on_float_array_to_set" from="." to="MicroBitLeds5x5/Code/IotMicroBitSet5x5LedsTexture" method="set_array_with_float"]
+[connection signal="on_packed_byte_array_to_set" from="." to="MicroBitLeds5x5/Code/IotMicroBitSet5x5LedsTexture" method="set_leds_from_packed_byte_array"]
+[connection signal="on_refresh_leds_texture_request" from="." to="MicroBitLeds5x5/Code/IotMicroBitSet5x5LedsTexture" method="refresh_leds_texture"]
+[connection signal="on_text_image_to_set" from="." to="MicroBitLeds5x5/Code/IotMicroBitSet5x5LedsTexture" method="set_leds_from_text_image"]
+
+[editable path="MicroBitShape"]
+[editable path="MicroBitLeds5x5"]
