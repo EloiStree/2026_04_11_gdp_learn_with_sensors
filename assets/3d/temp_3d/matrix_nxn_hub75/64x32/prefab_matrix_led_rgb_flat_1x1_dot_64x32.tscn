@@ -1,0 +1,84 @@
+[gd_scene format=4 uid="uid://1soc0wbrb2m6"]
+
+[ext_resource type="Script" uid="uid://cgvvqsi8gk0kc" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/script/iot_matrix_nxn_change_leds_texture_on_material.gd" id="1_bbo8f"]
+[ext_resource type="Texture2D" uid="uid://di18y4h2bjsw5" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/svg/matrix_leds_64x32.svg" id="2_ll1mv"]
+[ext_resource type="ArrayMesh" uid="uid://c1c86gpc57iit" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/16x16/2d/matrix_leds_now_poly_2d_1x1_meter.obj" id="3_1rg0x"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wmcm6"]
+resource_name = "material_matrix_low_poly_body"
+albedo_color = Color(0.2890625, 0.2890625, 0.2890625, 1)
+metallic = 0.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7uh6q"]
+resource_name = "material_matrix_low_poly_mask_texture"
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_color = Color(0, 0, 0, 1)
+albedo_texture = ExtResource("2_ll1mv")
+metallic = 0.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gdbik"]
+resource_name = "material_matrix_low_poly_led_texture"
+albedo_color = Color(0.001254, 0.943342, 0.02837, 1)
+metallic = 0.5
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_qtm6f"]
+_surfaces = [{
+"aabb": AABB(0, -0.1, -2, 2, 0.1, 2),
+"attribute_data": PackedByteArray("/5////9f////n/+//1//v/+f/7//X/+//5//f/9f/3//n/9//1//f/+f/z//X/8//5//P/9f/z//nwAA/18AAP9f/3//H/9//1//P/8f/z8="),
+"format": 34896613399,
+"index_count": 30,
+"index_data": PackedByteArray("AAABAAIAAgABAAMABAAFAAYABgAFAAcACAAJAAoACgAJAAsADAANAA4ADgANAA8AEAARABIAEgARABMA"),
+"material": SubResource("StandardMaterial3D_wmcm6"),
+"name": "material_matrix_low_poly_body",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 20,
+"vertex_data": PackedByteArray("AAD/////VNUAAAAA//9U1QAA//8AAFTVAAAAAAAAVNUAAP//AAD//wAAAAAAAP///////wAA/////wAAAAD///////8AAFTV//8AAAAAVNX///////9U1f//AAD//1TV/////////7///wAA////vwAA//////+/AAAAAP///7///wAAAAD/vwAAAAAAAP+///8AAP///78AAAAA////v1TVVNVU1VTVVNVU1VTVVNX/v/+//7//v/+//7//v/+/qiqqKqoqqiqqKqoqqiqqKv////////////////////8AAP9/AAD/fwAA/38AAP9/")
+}, {
+"aabb": AABB(0, 0, -2, 2, 1e-05, 2),
+"attribute_data": PackedByteArray("/////wAA/////wAAAAAAAA=="),
+"format": 34896613399,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgABAAMA"),
+"material": SubResource("StandardMaterial3D_7uh6q"),
+"name": "material_matrix_low_poly_mask_texture",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("//8AAP///78AAAAA////v///AAAAAP+/AAAAAAAA/7////9/////f////3////9/")
+}, {
+"aabb": AABB(0, -0.000384, -2, 2, 1e-05, 2),
+"attribute_data": PackedByteArray("/////wAA/////wAAAAAAAA=="),
+"format": 34896613399,
+"index_count": 6,
+"index_data": PackedByteArray("AAABAAIAAgABAAMA"),
+"material": SubResource("StandardMaterial3D_gdbik"),
+"name": "material_matrix_low_poly_led_texture",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 4,
+"vertex_data": PackedByteArray("//8AAP///78AAAAA////v///AAAAAP+/AAAAAAAA/7////9/////f////3////9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = ExtResource("3_1rg0x")
+
+[node name="MatrixLedRgbFlat1x1Dot64x32" type="Node3D" unique_id=156017434]
+
+[node name="Code" type="Node" parent="." unique_id=289354386]
+
+[node name="IotMatrixNxNChangeLedsTextureOnMaterial" type="Node" parent="Code" unique_id=652383176 node_paths=PackedStringArray("_target_mesh_instance")]
+script = ExtResource("1_bbo8f")
+_leds_width = 64
+_leds_height = 32
+_target_mesh_instance = NodePath("../../MatrixLedsNowPoly2d1x1Meter")
+_mesh_surface_to_affect_index = 2
+_leds_color_in_texture_on = Color(0, 0.07778835, 1, 1)
+_leds_color_in_texture_off = Color(0.09393988, 0.093646646, 0.20784314, 1)
+_set_with_random_value_at_ready = true
+metadata/_custom_type_script = "uid://cgvvqsi8gk0kc"
+
+[node name="MatrixLedsNowPoly2d1x1Meter" type="MeshInstance3D" parent="." unique_id=456609048]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+mesh = SubResource("ArrayMesh_qtm6f")

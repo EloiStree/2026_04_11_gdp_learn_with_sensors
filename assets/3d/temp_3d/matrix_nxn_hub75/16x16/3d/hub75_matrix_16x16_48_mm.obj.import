@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c12s04siisrxp"
+path="res://.godot/imported/hub75_matrix_16x16_48_mm.obj-42ec72f700898359c0b4a5baecf0e10f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/hub75_matrix_16x16_48_mm.obj-42ec72f700898359c0b4a5baecf0e10f.mesh"]
+
+source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/16x16/3d/hub75_matrix_16x16_48_mm.obj"
+dest_files=["res://.godot/imported/hub75_matrix_16x16_48_mm.obj-42ec72f700898359c0b4a5baecf0e10f.mesh", "res://.godot/imported/hub75_matrix_16x16_48_mm.obj-42ec72f700898359c0b4a5baecf0e10f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

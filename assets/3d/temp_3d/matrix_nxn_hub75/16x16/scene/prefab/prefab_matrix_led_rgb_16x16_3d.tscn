@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cwnvghdliqos1"]
+
+[ext_resource type="Script" uid="uid://cgvvqsi8gk0kc" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/script/iot_matrix_nxn_change_leds_texture_on_material.gd" id="1_0xkfy"]
+[ext_resource type="PackedScene" uid="uid://bjf4nf4128mn8" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/16x16/scene/prefab/prefab_matrix_led_rgb_16x16_no_face_3d.tscn" id="2_uhxod"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vlxfj"]
+shading_mode = 0
+albedo_color = Color(0, 1, 0.010189772, 1)
+
+[sub_resource type="QuadMesh" id="QuadMesh_frhqf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dcu37"]
+shading_mode = 0
+albedo_color = Color(0, 1, 0.05825329, 1)
+
+[node name="MatrixLedRgb16x16" type="Node3D" unique_id=1400363824]
+
+[node name="Node" type="Node" parent="." unique_id=1256261018]
+
+[node name="SetLedFront" type="Node" parent="Node" unique_id=1847006065 node_paths=PackedStringArray("_target_mesh_instance")]
+script = ExtResource("1_0xkfy")
+_target_mesh_instance = NodePath("../../FrontFaceQuad")
+_leds_color_in_texture_on = Color(0, 1, 0.103220224, 1)
+_leds_color_in_texture_off = Color(0.054647017, 0.10196078, 0.06647546, 1)
+_set_with_random_value_at_ready = true
+metadata/_custom_type_script = "uid://cgvvqsi8gk0kc"
+
+[node name="FrontFaceQuad" type="MeshInstance3D" parent="." unique_id=1512655782]
+transform = Transform3D(0.047, 0, 0, 0, -2.0544353e-09, 0.047, 0, -0.047, -2.0544353e-09, 0.024, -0.00038188422, -0.024)
+material_override = SubResource("StandardMaterial3D_vlxfj")
+mesh = SubResource("QuadMesh_frhqf")
+
+[node name="BackFaceQuad" type="MeshInstance3D" parent="." unique_id=2088634386]
+transform = Transform3D(-0.047, 0, -4.1088706e-09, 4.1088706e-09, -2.0544353e-09, -0.047, -1.7960444e-16, -0.047, 2.0544353e-09, 0.024, -0.0039758356, -0.024)
+material_override = SubResource("StandardMaterial3D_dcu37")
+mesh = SubResource("QuadMesh_frhqf")
+
+[node name="MatrixLedRgb16x16NoFace3D" parent="." unique_id=440678986 instance=ExtResource("2_uhxod")]

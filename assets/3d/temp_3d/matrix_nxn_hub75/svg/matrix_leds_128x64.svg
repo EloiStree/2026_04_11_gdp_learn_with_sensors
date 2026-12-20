@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="384mm"
+     height="192mm"
+  viewBox="0 0 384 192">
+  <defs>
+    <pattern id="hole-grid" width="3" height="3" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#000000" />
+    </pattern>
+    <mask id="panel-cutouts" x="0" y="0" width="384" height="192"
+          maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse">
+      <rect width="384" height="192" fill="#ffffff" />
+      <rect width="384" height="192" fill="url(#hole-grid)" />
+    </mask>
+  </defs>
+  <rect id="white-panel" width="384" height="192" fill="#ffffff" mask="url(#panel-cutouts)" />
+</svg>

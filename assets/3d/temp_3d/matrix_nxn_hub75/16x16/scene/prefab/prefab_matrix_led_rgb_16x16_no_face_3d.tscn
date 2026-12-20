@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bjf4nf4128mn8"]
+
+[ext_resource type="Texture2D" uid="uid://b5rc34vxeccad" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/16x16/3d/led_grid_16x16_48_mm_color_uv.png" id="1_0rf8w"]
+[ext_resource type="ArrayMesh" uid="uid://c12s04siisrxp" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/16x16/3d/hub75_matrix_16x16_48_mm.obj" id="2_2iggo"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l28rr"]
+albedo_texture = ExtResource("1_0rf8w")
+
+[node name="MatrixLedRgb16x16NoFace3D" type="Node3D" unique_id=440678986]
+
+[node name="Hub75Matrix16x1648Mm" type="MeshInstance3D" parent="." unique_id=789602556]
+transform = Transform3D(1, 0, 0, 0, 4.4254704, 0, 0, 0, 1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_l28rr")
+mesh = ExtResource("2_2iggo")

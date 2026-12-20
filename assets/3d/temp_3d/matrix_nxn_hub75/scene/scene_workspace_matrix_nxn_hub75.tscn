@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bnj53ordekiil"]
+
+[ext_resource type="PackedScene" uid="uid://cg8qvxto17p2b" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/16x16/scene/prefab/prefab_matrix_led_rgb_flat_1x1_dot_16x16.tscn" id="1_a6lis"]
+[ext_resource type="PackedScene" uid="uid://dsyh85crqeem7" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/64x64/prefab_matrix_led_rgb_flat_1x1_dot_64x64.tscn" id="2_rclpm"]
+[ext_resource type="PackedScene" uid="uid://c4g667rev3ob" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/32x32/prefab_matrix_led_rgb_flat_1x1_dot_32x32.tscn" id="3_j4yjd"]
+[ext_resource type="PackedScene" uid="uid://bt66rw4tuakyn" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/128x64/prefab_matrix_led_rgb_flat_1x1_dot_128x64.tscn" id="4_x534w"]
+[ext_resource type="PackedScene" uid="uid://1soc0wbrb2m6" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/64x32/prefab_matrix_led_rgb_flat_1x1_dot_64x32.tscn" id="5_u0sd3"]
+
+[sub_resource type="Environment" id="Environment_a6lis"]
+background_mode = 1
+background_color = Color(0.1484375, 0.1484375, 0.1484375, 1)
+
+[node name="SceneWorkspaceMatrixNxnHub75" type="Node3D" unique_id=1656820869]
+
+[node name="MatrixLedRgbFlat1x1Dot16x16" parent="." unique_id=1019547531 instance=ExtResource("1_a6lis")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 0)
+
+[node name="MatrixLedRgbFlat1x1Dot32x32" parent="." unique_id=1218428762 instance=ExtResource("3_j4yjd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -2)
+
+[node name="MatrixLedRgbFlat1x1Dot64x32" parent="." unique_id=156017434 instance=ExtResource("5_u0sd3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="MatrixLedRgbFlat1x1Dot64x64" parent="." unique_id=2079848073 instance=ExtResource("2_rclpm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+
+[node name="MatrixLedRgbFlat1x1Dot128x64" parent="." unique_id=818438037 instance=ExtResource("4_x534w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.1920929e-07, 0)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=2135148417]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 2.8341722, -1.8919833)
+environment = SubResource("Environment_a6lis")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=848882752]
+transform = Transform3D(1, 0, 0, 0, 0.75764436, 0.65266764, 0, -0.65266764, 0.75764436, 0, 2.1809077, 0)

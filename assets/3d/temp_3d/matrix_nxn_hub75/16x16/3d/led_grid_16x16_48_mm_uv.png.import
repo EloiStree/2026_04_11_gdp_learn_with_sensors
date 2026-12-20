@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cjgwa7uml0o2u"
-path.s3tc="res://.godot/imported/led_grid_16x16_48_mm_uv.png-223f58e2ef8823362d6e14c5bfd2f3e5.s3tc.ctex"
-path.etc2="res://.godot/imported/led_grid_16x16_48_mm_uv.png-223f58e2ef8823362d6e14c5bfd2f3e5.etc2.ctex"
+path.s3tc="res://.godot/imported/led_grid_16x16_48_mm_uv.png-aebd31128bff291f05c57c50f15f61ad.s3tc.ctex"
+path.etc2="res://.godot/imported/led_grid_16x16_48_mm_uv.png-aebd31128bff291f05c57c50f15f61ad.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/hub75_matrix_panel/16x16/led_grid_16x16_48_mm_uv.png"
-dest_files=["res://.godot/imported/led_grid_16x16_48_mm_uv.png-223f58e2ef8823362d6e14c5bfd2f3e5.s3tc.ctex", "res://.godot/imported/led_grid_16x16_48_mm_uv.png-223f58e2ef8823362d6e14c5bfd2f3e5.etc2.ctex"]
+source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/16x16/3d/led_grid_16x16_48_mm_uv.png"
+dest_files=["res://.godot/imported/led_grid_16x16_48_mm_uv.png-aebd31128bff291f05c57c50f15f61ad.s3tc.ctex", "res://.godot/imported/led_grid_16x16_48_mm_uv.png-aebd31128bff291f05c57c50f15f61ad.etc2.ctex"]
 
 [params]
 
