@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://c4g667rev3ob" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/32x32/prefab_matrix_led_rgb_flat_1x1_dot_32x32.tscn" id="3_j4yjd"]
 [ext_resource type="PackedScene" uid="uid://bt66rw4tuakyn" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/128x64/prefab_matrix_led_rgb_flat_1x1_dot_128x64.tscn" id="4_x534w"]
 [ext_resource type="PackedScene" uid="uid://1soc0wbrb2m6" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/64x32/prefab_matrix_led_rgb_flat_1x1_dot_64x32.tscn" id="5_u0sd3"]
+[ext_resource type="PackedScene" uid="uid://ce8uv8ubhmr7r" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/16x16/scene/prefab/prefab_green_cross_rgb_flat_1x1_dot_16x16.tscn" id="6_rclpm"]
 
 [sub_resource type="Environment" id="Environment_a6lis"]
 background_mode = 1
@@ -28,8 +29,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.1920929e-07, 0)
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=2135148417]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 2.8341722, -1.8919833)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.231746, 2.8341722, -1.9663198)
 environment = SubResource("Environment_a6lis")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=848882752]
 transform = Transform3D(1, 0, 0, 0, 0.75764436, 0.65266764, 0, -0.65266764, 0.75764436, 0, 2.1809077, 0)
+
+[node name="GreenCrossRgbFlat1x1Dot16x16" parent="." unique_id=151262438 instance=ExtResource("6_rclpm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 0)

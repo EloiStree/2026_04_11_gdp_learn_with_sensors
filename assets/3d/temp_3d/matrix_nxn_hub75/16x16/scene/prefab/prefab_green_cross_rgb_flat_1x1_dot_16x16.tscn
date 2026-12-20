@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://ce8uv8ubhmr7r"]
+
+[ext_resource type="Script" uid="uid://dapvre1nk7og8" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/script/iot_facade_3d_green_cross_16x16.gd" id="1_wsjab"]
+[ext_resource type="PackedScene" uid="uid://cg8qvxto17p2b" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/16x16/scene/prefab/prefab_matrix_led_rgb_flat_1x1_dot_16x16.tscn" id="1_xxof5"]
+
+[node name="GreenCrossRgbFlat1x1Dot16x16" type="Node3D" unique_id=151262438 node_paths=PackedStringArray("_grid_0_16x16_top", "_grid_1_16x16_left", "_grid_2_16x16_center", "_grid_3_16x16_right", "_grid_4_16x16_down")]
+script = ExtResource("1_wsjab")
+_grid_0_16x16_top = NodePath("MatrixLedRgbFlat1x1Dot16x16Top/Code/IotMatrixNxNChangeLedsTextureOnMaterial")
+_grid_1_16x16_left = NodePath("MatrixLedRgbFlat1x1Dot16x16Left/Code/IotMatrixNxNChangeLedsTextureOnMaterial")
+_grid_2_16x16_center = NodePath("MatrixLedRgbFlat1x1Dot16x16Center/Code/IotMatrixNxNChangeLedsTextureOnMaterial")
+_grid_3_16x16_right = NodePath("MatrixLedRgbFlat1x1Dot16x16Right/Code/IotMatrixNxNChangeLedsTextureOnMaterial")
+_grid_4_16x16_down = NodePath("MatrixLedRgbFlat1x1Dot16x16Down/Code/IotMatrixNxNChangeLedsTextureOnMaterial")
+_led_color_high = Color(1, 0.5193566, 0.8745637, 1)
+_led_color_low = Color(0.2, 0.17790292, 0.1808971, 1)
+
+[node name="MatrixLedRgbFlat1x1Dot16x16Top" parent="." unique_id=1019547531 instance=ExtResource("1_xxof5")]
+transform = Transform3D(0.333, 0, 0, 0, 0.333, 0, 0, 0, 0.333, 0.6659999, 0, -1.332)
+
+[node name="IotMatrixNxNChangeLedsTextureOnMaterial" parent="MatrixLedRgbFlat1x1Dot16x16Top/Code" parent_id_path=PackedInt32Array(1019547531, 1442794548) index="0" unique_id=777783287]
+_leds_color_in_texture_on = Color(0, 1, 0.04434848, 1)
+_leds_color_in_texture_off = Color(0.12960996, 0.1953125, 0.12077836, 1)
+
+[node name="MatrixLedRgbFlat1x1Dot16x16Left" parent="." unique_id=1306897239 instance=ExtResource("1_xxof5")]
+transform = Transform3D(0.333, 0, 0, 0, 0.333, 0, 0, 0, 0.333, 0, 0, -0.666)
+
+[node name="IotMatrixNxNChangeLedsTextureOnMaterial" parent="MatrixLedRgbFlat1x1Dot16x16Left/Code" parent_id_path=PackedInt32Array(1306897239, 1442794548) index="0" unique_id=777783287]
+_leds_color_in_texture_on = Color(0, 1, 0.04434848, 1)
+_leds_color_in_texture_off = Color(0.12960996, 0.1953125, 0.12077836, 1)
+
+[node name="MatrixLedRgbFlat1x1Dot16x16Center" parent="." unique_id=1766694988 instance=ExtResource("1_xxof5")]
+transform = Transform3D(0.333, 0, 0, 0, 0.333, 0, 0, 0, 0.333, 0.666, 0, -0.666)
+
+[node name="IotMatrixNxNChangeLedsTextureOnMaterial" parent="MatrixLedRgbFlat1x1Dot16x16Center/Code" parent_id_path=PackedInt32Array(1766694988, 1442794548) index="0" unique_id=777783287]
+_leds_color_in_texture_on = Color(0, 1, 0.04434848, 1)
+_leds_color_in_texture_off = Color(0.12960996, 0.1953125, 0.12077836, 1)
+
+[node name="MatrixLedRgbFlat1x1Dot16x16Right" parent="." unique_id=975260525 instance=ExtResource("1_xxof5")]
+transform = Transform3D(0.333, 0, 0, 0, 0.333, 0, 0, 0, 0.333, 1.332, 0, -0.666)
+
+[node name="IotMatrixNxNChangeLedsTextureOnMaterial" parent="MatrixLedRgbFlat1x1Dot16x16Right/Code" parent_id_path=PackedInt32Array(975260525, 1442794548) index="0" unique_id=777783287]
+_leds_color_in_texture_on = Color(0, 1, 0.04434848, 1)
+_leds_color_in_texture_off = Color(0.12960996, 0.1953125, 0.12077836, 1)
+
+[node name="MatrixLedRgbFlat1x1Dot16x16Down" parent="." unique_id=1518646666 instance=ExtResource("1_xxof5")]
+transform = Transform3D(0.333, 0, 0, 0, 0.333, 0, 0, 0, 0.333, 0.666, 0, 0)
+
+[node name="IotMatrixNxNChangeLedsTextureOnMaterial" parent="MatrixLedRgbFlat1x1Dot16x16Down/Code" parent_id_path=PackedInt32Array(1518646666, 1442794548) index="0" unique_id=777783287]
+_leds_color_in_texture_on = Color(0, 1, 0.04434848, 1)
+_leds_color_in_texture_off = Color(0.12960996, 0.1953125, 0.12077836, 1)
+
+[editable path="MatrixLedRgbFlat1x1Dot16x16Top"]
+[editable path="MatrixLedRgbFlat1x1Dot16x16Left"]
+[editable path="MatrixLedRgbFlat1x1Dot16x16Center"]
+[editable path="MatrixLedRgbFlat1x1Dot16x16Right"]
+[editable path="MatrixLedRgbFlat1x1Dot16x16Down"]
