@@ -26,6 +26,7 @@ var _led_byte_count: int = _leds_width * _leds_height / 8
 @export var _set_with_random_value_at_ready: bool = false
 
 
+
 func set_led_color_when_high(color: Color) -> void:
 	_leds_color_in_texture_on = color
 
@@ -47,13 +48,20 @@ func _ready() -> void:
 		refresh_texture_with_temporary_color_array()
 
 func set_next_frame_with_packed_byte_array(packed_byte_array: PackedByteArray) -> void:
+
+
 	if packed_byte_array.size() == _byte_count_to_set_with_float:
-		set_next_frame_with_packed_byte_array_byte(packed_byte_array)
+		set_next_frame_with_packed_byte_array_from_grayscale(packed_byte_array)
 	elif packed_byte_array.size() == _byte_count_to_set_with_rgb:
-		set_next_frame_with_packed_byte_array_rgb(packed_byte_array)
+		set_next_frame_with_packed_byte_array_from_rgb(packed_byte_array)
 	elif packed_byte_array.size() == _byte_count_to_set_with_bit:
-		set_next_frame_with_packed_byte_array_bit_on_off(packed_byte_array)
-		
+		set_next_frame_with_packed_byte_array_from_bit_on_off(packed_byte_array)
+	elif packed_byte_array.size() < _byte_count_to_set_with_bit:
+		set_next_frame_with_packed_byte_array_from_bit_on_off(packed_byte_array)
+	elif packed_byte_array.size() < _byte_count_to_set_with_float:
+		set_next_frame_with_packed_byte_array_from_grayscale(packed_byte_array)
+	else:
+		set_next_frame_with_packed_byte_array_from_rgb(packed_byte_array)
 
 var _temporary_color_array: Array = []
 var _byte_count_to_set_with_bit: int = 0
@@ -92,23 +100,24 @@ func refresh_texture_with_temporary_color_array() -> void:
 
 
 
-func set_next_frame_with_packed_byte_array_bit_on_off(packed_byte_array: PackedByteArray) -> void:
+func set_next_frame_with_packed_byte_array_from_bit_on_off(packed_byte_array: PackedByteArray) -> void:
 	
 	if packed_byte_array.size() !=_byte_count_to_set_with_bit:
-		return
+		packed_byte_array.resize(_byte_count_to_set_with_bit)
 	for byte_index in range(_byte_count_to_set_with_bit):
 		var byte: int = packed_byte_array[byte_index]
 		for bit_index in range(8):
-			var pixel_index: int = byte_index * 8 + bit_index
+			var reversed_bit_index: int = 7 - bit_index
+			var pixel_index: int = byte_index * 8 + reversed_bit_index
 			if pixel_index >= _leds_width * _leds_height:
 				break
 			_temporary_color_array[pixel_index] = (
 				_leds_color_in_texture_on if (byte & (1 << bit_index)) != 0 else _leds_color_in_texture_off
 			)
 
-func set_next_frame_with_packed_byte_array_byte(packed_byte_array: PackedByteArray) -> void:
+func set_next_frame_with_packed_byte_array_from_grayscale(packed_byte_array: PackedByteArray) -> void:
 	if packed_byte_array.size() != _byte_count_to_set_with_float:
-		return
+		packed_byte_array.resize(_byte_count_to_set_with_float)
 	for byte_index in range(_byte_count_to_set_with_float):
 		var byte: int = packed_byte_array[byte_index]
 		var percent: float = byte / 255.0
@@ -116,9 +125,9 @@ func set_next_frame_with_packed_byte_array_byte(packed_byte_array: PackedByteArr
 
 	
 
-func set_next_frame_with_packed_byte_array_rgb(packed_byte_array: PackedByteArray) -> void:
+func set_next_frame_with_packed_byte_array_from_rgb(packed_byte_array: PackedByteArray) -> void:
 	if packed_byte_array.size() != _byte_count_to_set_with_rgb:
-		return
+		packed_byte_array.resize(_byte_count_to_set_with_rgb)
 	for pixel_index in range(_leds_width * _leds_height):
 		var byte_index: int = pixel_index * 3
 		if byte_index + 2 >= packed_byte_array.size():
@@ -185,7 +194,7 @@ func set_from_text_image(text_image: String) -> void:
 			if text_image[i * _leds_width + j] == "1":
 				byte |= 1 << bit_index
 		packed_byte_array.append(byte)
-	set_next_frame_with_packed_byte_array(packed_byte_array)
+	set_next_frame_with_packed_byte_array_from_bit_on_off(packed_byte_array)
 
 
 func remove_from_text_any_other_char_that_is_not_01(text_image: String) -> String:

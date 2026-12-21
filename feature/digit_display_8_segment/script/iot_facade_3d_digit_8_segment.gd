@@ -5,10 +5,9 @@ extends Node3D
 @export var _set_segment_with_char:IotDigit8SegmentWithLetter
 
 func set_with_loaded_char(text_char:String):
-	_set_segment_with_char.set_digit_from_char(text_char)
+	if _set_segment_one_by_one:
+		_set_segment_one_by_one.set_with_digit_char(text_char)
 
-func set_with_text_image(text_image:String):
-	_set_segment_with_char.set_digit_from_string_image_0_1(text_image)
 	
 func set_all_at_random():
 	_set_segment_one_by_one.set_all_at_random()

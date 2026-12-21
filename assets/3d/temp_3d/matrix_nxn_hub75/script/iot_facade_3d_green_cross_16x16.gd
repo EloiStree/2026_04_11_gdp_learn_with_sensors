@@ -44,7 +44,6 @@ func set_with_packed_byte_array(packed_bytes: PackedByteArray) -> void:
 		_grid_4_16x16_down.set_next_frame_with_packed_byte_array(pack_4)
 		refresh_all_textures()
 
-
 	# one byte per cell means top is compoaste of 16x16 bytes = 256 bytes = 2048 bits
 	# we have four square 5x256 bytes  = 1280
 	if packed_bytes.size() == 1280:
@@ -60,6 +59,7 @@ func set_with_packed_byte_array(packed_bytes: PackedByteArray) -> void:
 		_grid_3_16x16_right.set_next_frame_with_packed_byte_array(pack_3)
 		_grid_4_16x16_down.set_next_frame_with_packed_byte_array(pack_4)
 		refresh_all_textures()
+
 
 	# when you use rgb you have three time the size of one byte per cell
 	# so for 16x16 cells we have 256 bytes * 3 = 768 bytes per grid
@@ -79,9 +79,119 @@ func set_with_packed_byte_array(packed_bytes: PackedByteArray) -> void:
 		refresh_all_textures()
 
 
+
+	# (48x48)/8= 288
+	# 48x48= 2304
+	# 48x48*3= 6912
+
+	var corner_top_left:Vector2i = Vector2i(0, 0)
+	if packed_bytes.size() == 288:
+		## If the sender is lazy and send a 2D array of 48x48 bits instead of optimised format
+		## Could be code but I am lazy to implement it now
+		corner_top_left= Vector2i(16, 0)
+		var square_0 :PackedByteArray = extract_square_from_packed_bytes_in_bit_format(packed_bytes, corner_top_left)
+		corner_top_left = Vector2i(0, 16)
+		var square_1 :PackedByteArray = extract_square_from_packed_bytes_in_bit_format(packed_bytes, corner_top_left)
+		corner_top_left = Vector2i(16, 16)
+		var square_2 :PackedByteArray = extract_square_from_packed_bytes_in_bit_format(packed_bytes, corner_top_left)
+		corner_top_left = Vector2i(32, 16)
+		var square_3 :PackedByteArray = extract_square_from_packed_bytes_in_bit_format(packed_bytes, corner_top_left)
+		corner_top_left = Vector2i(16, 32)
+		var square_4 :PackedByteArray = extract_square_from_packed_bytes_in_bit_format(packed_bytes, corner_top_left)
+		_grid_0_16x16_top.set_next_frame_with_packed_byte_array(square_0)
+		_grid_1_16x16_left.set_next_frame_with_packed_byte_array(square_1)
+		_grid_2_16x16_center.set_next_frame_with_packed_byte_array(square_2)
+		_grid_3_16x16_right.set_next_frame_with_packed_byte_array(square_3)
+		_grid_4_16x16_down.set_next_frame_with_packed_byte_array(square_4)
+		refresh_all_textures()
+
+	if packed_bytes.size() == 2304:
+		## If the sender is lazy and send a 2D array of 48x48 bits instead of optimised format
+		## Could be code but I am lazy to implement it now
+		corner_top_left = Vector2i(16, 0)
+		var square_0 :PackedByteArray = extract_square_from_packed_bytes_in_grayscale_format(packed_bytes, corner_top_left)
+		corner_top_left = Vector2i(0, 16)
+		var square_1 :PackedByteArray = extract_square_from_packed_bytes_in_grayscale_format(packed_bytes, corner_top_left)
+		corner_top_left = Vector2i(16, 16)
+		var square_2 :PackedByteArray = extract_square_from_packed_bytes_in_grayscale_format(packed_bytes, corner_top_left)
+		corner_top_left = Vector2i(32, 16)
+		var square_3 :PackedByteArray = extract_square_from_packed_bytes_in_grayscale_format(packed_bytes, corner_top_left)
+		corner_top_left = Vector2i(16, 32)
+		var square_4 :PackedByteArray = extract_square_from_packed_bytes_in_grayscale_format(packed_bytes, corner_top_left)
+		_grid_0_16x16_top.set_next_frame_with_packed_byte_array(square_0)
+		_grid_1_16x16_left.set_next_frame_with_packed_byte_array(square_1)
+		_grid_2_16x16_center.set_next_frame_with_packed_byte_array(square_2)
+		_grid_3_16x16_right.set_next_frame_with_packed_byte_array(square_3)
+		_grid_4_16x16_down.set_next_frame_with_packed_byte_array(square_4)
+		refresh_all_textures()
+
+
+	if packed_bytes.size() == 6912:
+		## If the sender is lazy and send a 2D array of 48x48 bits instead of optimised format
+		## Could be code but I am lazy to implement it now
+		
+		corner_top_left = Vector2i(16, 0)
+		var square_0 :PackedByteArray = extract_square_from_packed_bytes_in_rgb_format(packed_bytes, corner_top_left)
+		corner_top_left = Vector2i(0, 16)
+		var square_1 :PackedByteArray = extract_square_from_packed_bytes_in_rgb_format(packed_bytes, corner_top_left)
+		corner_top_left = Vector2i(16, 16)
+		var square_2 :PackedByteArray = extract_square_from_packed_bytes_in_rgb_format(packed_bytes, corner_top_left)
+		corner_top_left = Vector2i(32, 16)
+		var square_3 :PackedByteArray = extract_square_from_packed_bytes_in_rgb_format(packed_bytes, corner_top_left)
+		corner_top_left = Vector2i(16, 32)
+		var square_4 :PackedByteArray = extract_square_from_packed_bytes_in_rgb_format(packed_bytes, corner_top_left)
+		_grid_0_16x16_top.set_next_frame_with_packed_byte_array(square_0)
+		_grid_1_16x16_left.set_next_frame_with_packed_byte_array(square_1)
+		_grid_2_16x16_center.set_next_frame_with_packed_byte_array(square_2)
+		_grid_3_16x16_right.set_next_frame_with_packed_byte_array(square_3)
+		_grid_4_16x16_down.set_next_frame_with_packed_byte_array(square_4)
+		refresh_all_textures()
+
+
+
+
 func refresh_all_textures() -> void:
 	_grid_0_16x16_top.refresh_texture_with_temporary_color_array()
 	_grid_1_16x16_left.refresh_texture_with_temporary_color_array()
 	_grid_2_16x16_center.refresh_texture_with_temporary_color_array()
 	_grid_3_16x16_right.refresh_texture_with_temporary_color_array()
 	_grid_4_16x16_down.refresh_texture_with_temporary_color_array()
+
+
+
+
+func extract_square_from_packed_bytes_in_bit_format(packed_bytes:PackedByteArray, corner:Vector2i) -> PackedByteArray:
+	## NEED TO BE VERIFIED
+	var square:PackedByteArray = PackedByteArray()
+	for y in range(16):
+		for x in range(16):
+			var bit_index:int = (corner.y + y) * 48 + (corner.x + x)
+			var byte_index:int = bit_index / 8
+			var bit_offset:int = bit_index % 8
+			var bit:int = (packed_bytes[byte_index] >> (7 - bit_offset)) & 1
+			if x % 8 == 0:
+				square.append(0)
+			square[square.size() - 1] |= bit << (7 - (x % 8))
+	return square
+
+
+func extract_square_from_packed_bytes_in_rgb_format(packed_bytes:PackedByteArray, corner:Vector2i) -> PackedByteArray:
+	## NEED TO BE VERIFIED
+	var square:PackedByteArray = PackedByteArray()
+	for y in range(16):
+		for x in range(16):
+			var index:int = ((corner.y + y) * 48 + (corner.x + x)) * 3
+			square.append(packed_bytes[index])
+			square.append(packed_bytes[index + 1])
+			square.append(packed_bytes[index + 2])
+	return square
+
+
+func extract_square_from_packed_bytes_in_grayscale_format(packed_bytes:PackedByteArray, corner:Vector2i) -> PackedByteArray:
+	## NEED TO BE VERIFIED
+	var square:PackedByteArray = PackedByteArray()
+	for y in range(16):
+		for x in range(16):
+			var index:int = (corner.y + y) * 48 + (corner.x + x)
+			square.append(packed_bytes[index])
+	return square
