@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://c6uybipxyubck"]
+
+[ext_resource type="Script" uid="uid://cgvvqsi8gk0kc" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/script/iot_matrix_nxn_change_leds_texture_on_material.gd" id="1_1hmsl"]
+[ext_resource type="ArrayMesh" uid="uid://b4dvnxf55xsof" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/leds_circular_board/leds_circular_137_mm/leds_low_poly_137_mm.obj" id="2_1yg8a"]
+[ext_resource type="Texture2D" uid="uid://ily6k1eyaalc" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/leds_circular_board/leds_circular_137_mm/leds_low_poly_137_mm_board_texture_uv.png" id="3_sta2c"]
+[ext_resource type="Texture2D" uid="uid://gsxop6fscyxs" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/leds_circular_board/leds_circular_137_mm/leds_low_poly_137_mm_body_texture_uv.png" id="4_l2vrx"]
+[ext_resource type="Texture2D" uid="uid://bbf00h57cph0d" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/leds_circular_board/leds_circular_137_mm/leds_low_poly_137_mm_leds_default.png" id="5_ude33"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1g6bx"]
+albedo_texture = ExtResource("3_sta2c")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tfew2"]
+albedo_texture = ExtResource("4_l2vrx")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8uyt1"]
+shading_mode = 0
+albedo_texture = ExtResource("5_ude33")
+
+[node name="LedsLowPoly137Mm" type="Node3D" unique_id=1910778343]
+
+[node name="Code" type="Node" parent="." unique_id=1553489964]
+
+[node name="IotMatrixNxNChangeLedsTextureOnMaterial" type="Node" parent="Code" unique_id=647324990 node_paths=PackedStringArray("_target_mesh_instance")]
+script = ExtResource("1_1hmsl")
+_leds_width = 8
+_leds_height = 8
+_target_mesh_instance = NodePath("../../LedsLowPoly137Mm")
+_mesh_surface_to_affect_index = 2
+_set_with_random_value_at_ready = true
+metadata/_custom_type_script = "uid://cgvvqsi8gk0kc"
+
+[node name="LedsLowPoly137Mm" type="MeshInstance3D" parent="." unique_id=1707158604]
+mesh = ExtResource("2_1yg8a")
+surface_material_override/0 = SubResource("StandardMaterial3D_1g6bx")
+surface_material_override/1 = SubResource("StandardMaterial3D_tfew2")
+surface_material_override/2 = SubResource("StandardMaterial3D_8uyt1")

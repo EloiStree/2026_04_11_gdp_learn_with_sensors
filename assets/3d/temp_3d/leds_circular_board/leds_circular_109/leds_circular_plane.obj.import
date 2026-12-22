@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cslq53g6irxrr"
+path="res://.godot/imported/leds_circular_plane.obj-260e18b494b04fcf860860deca4fb529.mesh"
+
+[deps]
+
+files=["res://.godot/imported/leds_circular_plane.obj-260e18b494b04fcf860860deca4fb529.mesh"]
+
+source_file="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/leds_circular_board/leds_circular_109/leds_circular_plane.obj"
+dest_files=["res://.godot/imported/leds_circular_plane.obj-260e18b494b04fcf860860deca4fb529.mesh", "res://.godot/imported/leds_circular_plane.obj-260e18b494b04fcf860860deca4fb529.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

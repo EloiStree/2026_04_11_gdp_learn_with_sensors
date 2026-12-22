@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://djw5mftkhai0k"]
+
+[ext_resource type="Script" uid="uid://cgvvqsi8gk0kc" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/matrix_nxn_hub75/script/iot_matrix_nxn_change_leds_texture_on_material.gd" id="1_bwaar"]
+[ext_resource type="ArrayMesh" uid="uid://cslq53g6irxrr" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/leds_circular_board/leds_circular_109/leds_circular_plane.obj" id="2_ayen7"]
+[ext_resource type="Texture2D" uid="uid://crdm36cxqdbau" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/leds_circular_board/image_circular_board.png" id="3_cw6n0"]
+[ext_resource type="Texture2D" uid="uid://bq3ljnswd0e0j" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/leds_circular_board/leds_circular_109/leds_circular_texture.png" id="4_irx2u"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m8pxh"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_texture = ExtResource("3_cw6n0")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kgxiq"]
+albedo_texture = ExtResource("4_irx2u")
+
+[sub_resource type="BoxMesh" id="BoxMesh_2u68n"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vkw2w"]
+albedo_color = Color(1, 0, 0.14217949, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_d41cy"]
+material = SubResource("StandardMaterial3D_vkw2w")
+
+[node name="LedCircular2D109" type="Node3D" unique_id=1085796171]
+
+[node name="Code" type="Node" parent="." unique_id=392142546]
+
+[node name="IotMatrixNxNChangeLedsTextureOnMaterial" type="Node" parent="Code" unique_id=1755712280 node_paths=PackedStringArray("_target_mesh_instance")]
+script = ExtResource("1_bwaar")
+_target_mesh_instance = NodePath("../../Scale132mm/LedsCircularPlane")
+_mesh_surface_to_affect_index = 1
+metadata/_custom_type_script = "uid://cgvvqsi8gk0kc"
+
+[node name="Scale132mm" type="Node3D" parent="." unique_id=358435711]
+transform = Transform3D(0.132, 0, 0, 0, 0.132, 0, 0, 0, 0.132, 0, 0, 0)
+
+[node name="LedsCircularPlane" type="MeshInstance3D" parent="Scale132mm" unique_id=1834527668]
+mesh = ExtResource("2_ayen7")
+surface_material_override/0 = SubResource("StandardMaterial3D_m8pxh")
+surface_material_override/1 = SubResource("StandardMaterial3D_kgxiq")
+
+[node name="RealSize" type="MeshInstance3D" parent="." unique_id=1660143457]
+transform = Transform3D(0.132, 0, 0, 0, 0.004, 0, 0, 0, 0.132, 0, 0, 0)
+visible = false
+mesh = SubResource("BoxMesh_2u68n")
+
+[node name="RealSize2" type="MeshInstance3D" parent="RealSize" unique_id=534741489]
+visible = false
+mesh = SubResource("CylinderMesh_d41cy")

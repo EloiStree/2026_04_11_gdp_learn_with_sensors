@@ -4,7 +4,7 @@
 [ext_resource type="ArrayMesh" uid="uid://bec45vgd0i3p5" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/step_motor/item/28_byj/sm_28byj_bit.obj" id="2_86523"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yvacg"]
-albedo_color = Color(0.7325953, 0.72244686, 0.718086, 1)
+albedo_color = Color(0.38671875, 0.3805147, 0.3784467, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ov3kb"]
 albedo_color = Color(0.64488083, 0.5298125, 0.0917161, 1)

@@ -47,6 +47,12 @@ func _ready() -> void:
 		set_next_frame_with_packed_byte_array(random_packed_byte_array)
 		refresh_texture_with_temporary_color_array()
 
+
+func set_next_and_refresh_frame_with_packed_byte_array(packed_byte_array: PackedByteArray) -> void:
+	set_next_frame_with_packed_byte_array(packed_byte_array)
+	refresh_texture_with_temporary_color_array()
+
+
 func set_next_frame_with_packed_byte_array(packed_byte_array: PackedByteArray) -> void:
 
 
