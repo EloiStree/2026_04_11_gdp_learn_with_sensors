@@ -107,8 +107,8 @@ func refresh_texture_with_temporary_color_array() -> void:
 
 
 func set_next_frame_with_packed_byte_array_from_bit_on_off(packed_byte_array: PackedByteArray) -> void:
-	
 	if packed_byte_array.size() !=_byte_count_to_set_with_bit:
+		packed_byte_array = packed_byte_array.duplicate()
 		packed_byte_array.resize(_byte_count_to_set_with_bit)
 	for byte_index in range(_byte_count_to_set_with_bit):
 		var byte: int = packed_byte_array[byte_index]
@@ -123,6 +123,7 @@ func set_next_frame_with_packed_byte_array_from_bit_on_off(packed_byte_array: Pa
 
 func set_next_frame_with_packed_byte_array_from_grayscale(packed_byte_array: PackedByteArray) -> void:
 	if packed_byte_array.size() != _byte_count_to_set_with_float:
+		packed_byte_array = packed_byte_array.duplicate()
 		packed_byte_array.resize(_byte_count_to_set_with_float)
 	for byte_index in range(_byte_count_to_set_with_float):
 		var byte: int = packed_byte_array[byte_index]
@@ -133,6 +134,7 @@ func set_next_frame_with_packed_byte_array_from_grayscale(packed_byte_array: Pac
 
 func set_next_frame_with_packed_byte_array_from_rgb(packed_byte_array: PackedByteArray) -> void:
 	if packed_byte_array.size() != _byte_count_to_set_with_rgb:
+		packed_byte_array = packed_byte_array.duplicate()
 		packed_byte_array.resize(_byte_count_to_set_with_rgb)
 	for pixel_index in range(_leds_width * _leds_height):
 		var byte_index: int = pixel_index * 3

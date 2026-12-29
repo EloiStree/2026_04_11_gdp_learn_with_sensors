@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://exc31xwoyyaw"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_g13wp"]
+size = Vector3(0.841, 0.001, 1.189)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7j6oe"]
+size = Vector3(0.594, 0.001, 0.841)
+
+[sub_resource type="BoxMesh" id="BoxMesh_tqubm"]
+size = Vector3(0.42, 0.001, 0.594)
+
+[sub_resource type="BoxMesh" id="BoxMesh_x3hjp"]
+size = Vector3(0.297, 0.001, 0.42)
+
+[sub_resource type="BoxMesh" id="BoxMesh_q2gpw"]
+size = Vector3(0.21, 0.001, 0.297)
+
+[sub_resource type="BoxMesh" id="BoxMesh_jwg5g"]
+size = Vector3(0.148, 1, -0.21)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lsjuv"]
+size = Vector3(0.105, 0.001, 0.148)
+
+[sub_resource type="BoxMesh" id="BoxMesh_w4qsv"]
+size = Vector3(0.074, 0.001, -0.105)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cmtvb"]
+size = Vector3(0.052, 0.001, 0.074)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3hpxu"]
+size = Vector3(0.037, 0.001, -0.052)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8kc4i"]
+size = Vector3(0.026, 0.001, -0.037)
+
+[node name="SceneWorkspaceA4Format" type="Node3D" unique_id=1667908526]
+
+[node name="A0D841x1189" type="Node3D" parent="." unique_id=956711597]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="A0D841x1189" unique_id=68151050]
+mesh = SubResource("BoxMesh_g13wp")
+
+[node name="A1D594x841" type="Node3D" parent="." unique_id=2023686944]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="A1D594x841" unique_id=724598097]
+mesh = SubResource("BoxMesh_7j6oe")
+
+[node name="A2D420 x 594" type="Node3D" parent="." unique_id=85475807]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="A2D420 x 594" unique_id=414742811]
+mesh = SubResource("BoxMesh_tqubm")
+
+[node name="A3D297 x 420" type="Node3D" parent="." unique_id=2136373077]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="A3D297 x 420" unique_id=648907198]
+mesh = SubResource("BoxMesh_x3hjp")
+
+[node name="A4D210 x 297" type="Node3D" parent="." unique_id=118341671]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="A4D210 x 297" unique_id=1371253271]
+mesh = SubResource("BoxMesh_q2gpw")
+
+[node name="A5D148 x 210" type="Node3D" parent="." unique_id=829346917]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="A5D148 x 210" unique_id=962780230]
+mesh = SubResource("BoxMesh_jwg5g")
+
+[node name="A6D105 x 148" type="Node3D" parent="." unique_id=1166213590]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="A6D105 x 148" unique_id=877167084]
+custom_aabb = AABB(0.105, 0, -0.148, 0, 0, 0)
+mesh = SubResource("BoxMesh_lsjuv")
+
+[node name="A7D74 x 105" type="Node3D" parent="." unique_id=908789643]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="A7D74 x 105" unique_id=1396472022]
+mesh = SubResource("BoxMesh_w4qsv")
+
+[node name="A8D52 x 74" type="Node3D" parent="." unique_id=347611367]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="A8D52 x 74" unique_id=1394543561]
+mesh = SubResource("BoxMesh_cmtvb")
+
+[node name="A9D37 x 52" type="Node3D" parent="." unique_id=1826067592]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="A9D37 x 52" unique_id=1831659495]
+mesh = SubResource("BoxMesh_3hpxu")
+
+[node name="A10D26x37" type="Node3D" parent="." unique_id=641060256]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="A10D26x37" unique_id=1728238626]
+mesh = SubResource("BoxMesh_8kc4i")

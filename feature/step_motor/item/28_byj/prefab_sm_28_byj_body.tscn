@@ -1,7 +1,10 @@
 [gd_scene format=3 uid="uid://drbtxia3cj2ct"]
 
 [ext_resource type="ArrayMesh" uid="uid://dwhigwx8ksg1h" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/step_motor/item/28_byj/sm_28byj_body.obj" id="1_cepe1"]
+[ext_resource type="Script" uid="uid://d0iht1th1sjft" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/step_motor/script/iot_step_motor_from_step_to_raw_value.gd" id="1_ov3kb"]
+[ext_resource type="Script" uid="uid://m8bdvg7cdeou" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/step_motor/script/iot_step_motor_degree_to_node_rotation.gd" id="1_yvacg"]
 [ext_resource type="ArrayMesh" uid="uid://bec45vgd0i3p5" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/step_motor/item/28_byj/sm_28byj_bit.obj" id="2_86523"]
+[ext_resource type="Script" uid="uid://dksw2qmon1lyk" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/step_motor/script/iot_step_motor_distance_to_node_translation.gd" id="2_ov3kb"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yvacg"]
 albedo_color = Color(0.38671875, 0.3805147, 0.3784467, 1)
@@ -9,14 +12,40 @@ albedo_color = Color(0.38671875, 0.3805147, 0.3784467, 1)
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ov3kb"]
 albedo_color = Color(0.64488083, 0.5298125, 0.0917161, 1)
 
-[node name="prefab_sm_28byj_body" type="Node3D" unique_id=1665543974]
+[node name="StepMotor28BYJ" type="Node3D" unique_id=1665543974]
+
+[node name="Code" type="Node" parent="." unique_id=1651245693]
+
+[node name="StepToRawValue" type="Node" parent="Code" unique_id=1606048448 node_paths=PackedStringArray("_hat_center_node", "_hat_radius_node")]
+script = ExtResource("1_ov3kb")
+_hat_center_node = NodePath("../../RotationRoot/HatCenterPoint")
+_hat_radius_node = NodePath("../../RotationRoot/HatCenterPoint/HatRadiusPoint")
+
+[node name="Rotate" type="Node" parent="Code/StepToRawValue" unique_id=2020944874 node_paths=PackedStringArray("_nodes_to_rotate_locally")]
+script = ExtResource("1_yvacg")
+_nodes_to_rotate_locally = [NodePath("../../../RotationRoot/AnchorToRotate")]
+_rotation_axis = Vector3(0, 1, 0)
+
+[node name="Move" type="Node" parent="Code/StepToRawValue" unique_id=1005577003 node_paths=PackedStringArray("_nodes_to_move")]
+script = ExtResource("2_ov3kb")
+_nodes_to_move = [NodePath("../../..")]
 
 [node name="body" type="MeshInstance3D" parent="." unique_id=998244293]
 mesh = ExtResource("1_cepe1")
 surface_material_override/0 = SubResource("StandardMaterial3D_yvacg")
 
-[node name="Anchor" type="Node3D" parent="." unique_id=897894619]
+[node name="RotationRoot" type="Node3D" parent="." unique_id=1199840616]
 
-[node name="head" type="MeshInstance3D" parent="Anchor" unique_id=620706957]
+[node name="HatCenterPoint" type="Node3D" parent="RotationRoot" unique_id=979653622]
+
+[node name="HatRadiusPoint" type="Node3D" parent="RotationRoot/HatCenterPoint" unique_id=1129964081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010424092, 0, 0)
+
+[node name="AnchorToRotate" type="Node3D" parent="RotationRoot" unique_id=897894619]
+
+[node name="head" type="MeshInstance3D" parent="RotationRoot/AnchorToRotate" unique_id=620706957]
 mesh = ExtResource("2_86523")
 surface_material_override/0 = SubResource("StandardMaterial3D_ov3kb")
+
+[connection signal="on_estimated_distance_in_meter_updated" from="Code/StepToRawValue" to="Code/StepToRawValue/Move" method="set_distance_in_meter"]
+[connection signal="on_rotation_angle_updated" from="Code/StepToRawValue" to="Code/StepToRawValue/Rotate" method="set_degree"]

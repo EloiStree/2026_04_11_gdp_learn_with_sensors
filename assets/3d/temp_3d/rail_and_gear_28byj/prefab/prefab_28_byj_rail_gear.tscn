@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cej3m6r5jk48l"]
+
+[ext_resource type="Material" uid="uid://c32tx6inqgidt" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/rail_and_gear_28byj/material/material_rail_gear_28byj.tres" id="1_3matt"]
+[ext_resource type="ArrayMesh" uid="uid://cbpibd7pgykmw" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/rail_and_gear_28byj/3d/28byj_rail_gear.obj" id="2_2vspu"]
+
+[node name="28ByjRailGear" type="Node3D" unique_id=102757078]
+
+[node name="28ByjRailGearMesh" type="MeshInstance3D" parent="." unique_id=901798371]
+material_override = ExtResource("1_3matt")
+mesh = ExtResource("2_2vspu")

@@ -8,7 +8,7 @@
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_xrrh2"]
 
-[node name="ItemSg90Clamped" type="Node3D" unique_id=368480442]
+[node name="PrefabSg90Clamped" type="Node3D" unique_id=368480442]
 
 [node name="Node" type="Node" parent="." unique_id=1090794186]
 

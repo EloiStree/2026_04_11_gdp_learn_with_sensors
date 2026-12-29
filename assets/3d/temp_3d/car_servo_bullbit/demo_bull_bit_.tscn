@@ -6,7 +6,7 @@
 [ext_resource type="Script" uid="uid://6plj8stii803" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/servo_motor/servo_motor_conitnus/script/sensor_view_servo_motor_continue_angle.gd" id="4_8hp0m"]
 [ext_resource type="Material" uid="uid://p06a8xn248r0" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/car_servo_bullbit/mat_bull_bit_spacer_color.tres" id="4_ktkvd"]
 [ext_resource type="Material" uid="uid://b3p3y1tbn2f51" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/car_servo_bullbit/mat_bull_bit_stabilo_color.tres" id="5_8hp0m"]
-[ext_resource type="PackedScene" uid="uid://queo2xoc3qjh" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/servo_motor/servo_motor_clamp/item/sg90/scene/item_sg_90.tscn" id="6_nde6h"]
+[ext_resource type="PackedScene" uid="uid://queo2xoc3qjh" path="res://addons/2026_04_11_gdp_learn_with_sensors/feature/servo_motor/servo_motor_clamp/item/sg90/scene/prefab_sg_90.tscn" id="6_nde6h"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rjkj0"]
 resource_name = "Steel - Satin.002"
