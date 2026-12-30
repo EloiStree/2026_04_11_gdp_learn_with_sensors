@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://mer2nw3efnmq"]
+
+[ext_resource type="Shader" uid="uid://c0018k05b8xka" path="res://addons/2026_04_11_gdp_learn_with_sensors/shader/material_iot_vertex_color.gdshader" id="1_idyek"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_idyek")
+shader_parameter/transparency_percent = 0.5

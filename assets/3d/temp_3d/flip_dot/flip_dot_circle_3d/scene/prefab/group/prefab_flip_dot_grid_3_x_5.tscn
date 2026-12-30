@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://bwfxxgiq00qxa"]
+
+[ext_resource type="Script" uid="uid://bof3ti4ws72yj" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/flip_dot/flip_dot_circle_3d/script/iot_flip_dot_array_reference.gd" id="1_iu3v5"]
+[ext_resource type="PackedScene" uid="uid://codnjgyljee75" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/flip_dot/flip_dot_circle_3d/scene/prefab/prefab_flip_dot_circular_minimal.tscn" id="1_r5841"]
+[ext_resource type="Script" uid="uid://km0kly8qhgut" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/flip_dot/flip_dot_circle_3d/script/iot_flip_dot_array_font_3x5.gd" id="2_v6thf"]
+
+[node name="FlipDotGrid3x5" type="Node3D" unique_id=207537389]
+
+[node name="Code" type="Node" parent="." unique_id=804745607]
+
+[node name="IotFlipDotArrayReference" type="Node" parent="Code" unique_id=1799947862 node_paths=PackedStringArray("_flip_dots", "_childrens_parent_node")]
+script = ExtResource("1_iu3v5")
+_flip_dots = [NodePath("../../Dots/FourBytesColumn/FlipDotCircularMinimal"), NodePath("../../Dots/FourBytesColumn2/FlipDotCircularMinimal"), NodePath("../../Dots/FourBytesColumn3/FlipDotCircularMinimal"), NodePath("../../Dots/FourBytesColumn/FlipDotCircularMinimal2"), NodePath("../../Dots/FourBytesColumn2/FlipDotCircularMinimal2"), NodePath("../../Dots/FourBytesColumn3/FlipDotCircularMinimal2"), NodePath("../../Dots/FourBytesColumn/FlipDotCircularMinimal3"), NodePath("../../Dots/FourBytesColumn2/FlipDotCircularMinimal3"), NodePath("../../Dots/FourBytesColumn3/FlipDotCircularMinimal3"), NodePath("../../Dots/FourBytesColumn/FlipDotCircularMinimal4"), NodePath("../../Dots/FourBytesColumn2/FlipDotCircularMinimal4"), NodePath("../../Dots/FourBytesColumn3/FlipDotCircularMinimal4"), NodePath("../../Dots/FourBytesColumn/FlipDotCircularMinimal5"), NodePath("../../Dots/FourBytesColumn2/FlipDotCircularMinimal5"), NodePath("../../Dots/FourBytesColumn3/FlipDotCircularMinimal5")]
+_set_random_at_ready = true
+_auto_complete_with_childrens = false
+_childrens_parent_node = NodePath("../..")
+metadata/_custom_type_script = "uid://bof3ti4ws72yj"
+
+[node name="IotFlipDotGridToArrayFont3x5" type="Node" parent="Code" unique_id=1816501290 node_paths=PackedStringArray("_dots")]
+script = ExtResource("2_v6thf")
+_dots = NodePath("../IotFlipDotArrayReference")
+metadata/_custom_type_script = "uid://km0kly8qhgut"
+
+[node name="Dots" type="Node3D" parent="." unique_id=1339449634]
+
+[node name="FourBytesColumn" type="Node3D" parent="Dots" unique_id=743048104]
+
+[node name="FlipDotCircularMinimal" parent="Dots/FourBytesColumn" unique_id=1126891281 instance=ExtResource("1_r5841")]
+
+[node name="FlipDotCircularMinimal2" parent="Dots/FourBytesColumn" unique_id=895333108 instance=ExtResource("1_r5841")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.017)
+
+[node name="FlipDotCircularMinimal3" parent="Dots/FourBytesColumn" unique_id=132052111 instance=ExtResource("1_r5841")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.034)
+
+[node name="FlipDotCircularMinimal4" parent="Dots/FourBytesColumn" unique_id=1446940807 instance=ExtResource("1_r5841")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.051)
+
+[node name="FlipDotCircularMinimal5" parent="Dots/FourBytesColumn" unique_id=1323638001 instance=ExtResource("1_r5841")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.068)
+
+[node name="FourBytesColumn2" type="Node3D" parent="Dots" unique_id=1120763007]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.016077135, 0, 0)
+
+[node name="FlipDotCircularMinimal" parent="Dots/FourBytesColumn2" unique_id=1006948119 instance=ExtResource("1_r5841")]
+
+[node name="FlipDotCircularMinimal2" parent="Dots/FourBytesColumn2" unique_id=688563347 instance=ExtResource("1_r5841")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.017)
+
+[node name="FlipDotCircularMinimal3" parent="Dots/FourBytesColumn2" unique_id=2143580481 instance=ExtResource("1_r5841")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.034)
+
+[node name="FlipDotCircularMinimal4" parent="Dots/FourBytesColumn2" unique_id=295325583 instance=ExtResource("1_r5841")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.051)
+
+[node name="FlipDotCircularMinimal5" parent="Dots/FourBytesColumn2" unique_id=1486766572 instance=ExtResource("1_r5841")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.068)
+
+[node name="FourBytesColumn3" type="Node3D" parent="Dots" unique_id=660084661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.03232618, 0, 0)
+
+[node name="FlipDotCircularMinimal" parent="Dots/FourBytesColumn3" unique_id=874948385 instance=ExtResource("1_r5841")]
+
+[node name="FlipDotCircularMinimal2" parent="Dots/FourBytesColumn3" unique_id=757236895 instance=ExtResource("1_r5841")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.017)
+
+[node name="FlipDotCircularMinimal3" parent="Dots/FourBytesColumn3" unique_id=1235456209 instance=ExtResource("1_r5841")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.034)
+
+[node name="FlipDotCircularMinimal4" parent="Dots/FourBytesColumn3" unique_id=378725911 instance=ExtResource("1_r5841")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.051)
+
+[node name="FlipDotCircularMinimal5" parent="Dots/FourBytesColumn3" unique_id=1697889549 instance=ExtResource("1_r5841")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.068)

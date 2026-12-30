@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://codnjgyljee75"]
+
+[ext_resource type="Script" uid="uid://b0hkqxhu1rsye" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/flip_dot/flip_dot_circle_3d/script/iot_facade_3d_set_flip_dot.gd" id="1_5i3lx"]
+[ext_resource type="AudioStream" uid="uid://lqotti7kncjs" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/flip_dot/flip_dot_circle_3d/audio/flip_dot_hit_sound.ogg" id="2_njjgr"]
+[ext_resource type="Script" uid="uid://1vr0i0a1bi7b" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/flip_dot/flip_dot_circle_3d/script/iot_flip_dot_set_rotation_of_one_dot.gd" id="3_aqse2"]
+[ext_resource type="Script" uid="uid://ccojiu7ufatl5" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/flip_dot/flip_dot_circle_3d/script/iot_flip_dot_timed_rotation_of_one_dot.gd" id="4_h0dwe"]
+[ext_resource type="Texture2D" uid="uid://brby62436t1gs" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/flip_dot/flip_dot_circle_3d/3d/flipdot_body_uv_color.png" id="5_x4a64"]
+[ext_resource type="ArrayMesh" uid="uid://cw4dpnrjocg44" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/flip_dot/flip_dot_circle_3d/3d/flipdot_body.obj" id="6_q3pvf"]
+[ext_resource type="Texture2D" uid="uid://dqwitpag3i1cr" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/flip_dot/flip_dot_circle_3d/3d/flipdot_dot_uv_color.png" id="7_ja6qe"]
+[ext_resource type="ArrayMesh" uid="uid://bv2dtaevv0v1p" path="res://addons/2026_04_11_gdp_learn_with_sensors/assets/3d/temp_3d/flip_dot/flip_dot_circle_3d/3d/flipdot_dot.obj" id="8_p7h5d"]
+
+[sub_resource type="Curve" id="Curve_d5n6f"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.40338984, 0.32142854), 1.6208795, 1.6208795, 0, 0, Vector2(0.5355932, 0.82142854), 0.78042346, 0.78042346, 0, 0, Vector2(1, 0.9642857), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_viqdn"]
+albedo_texture = ExtResource("5_x4a64")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b44hw"]
+albedo_texture = ExtResource("7_ja6qe")
+
+[node name="FlipDotCircularMinimal" type="Node3D" unique_id=1126891281]
+script = ExtResource("1_5i3lx")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=640058009]
+stream = ExtResource("2_njjgr")
+
+[node name="Code" type="Node" parent="." unique_id=222582501]
+
+[node name="IotFlipDotRotationOfOneDot" type="Node" parent="Code" unique_id=237239705 node_paths=PackedStringArray("_node_to_rotate_locally_on_z")]
+script = ExtResource("3_aqse2")
+_node_to_rotate_locally_on_z = NodePath("../../RootRotatingDot/AnchorRotatingDot")
+_on_left_position = 20.0
+_on_right_position = 160.0
+_current_rotation_as_percent_0_1 = 1.0
+_refresh_with_process = true
+metadata/_custom_type_script = "uid://1vr0i0a1bi7b"
+
+[node name="IotFlipDotTimedRotationOfOneDot" type="Node" parent="Code" unique_id=629142850 node_paths=PackedStringArray("_target_flip_dot")]
+script = ExtResource("4_h0dwe")
+_lerp_curve = SubResource("Curve_d5n6f")
+_target_flip_dot = NodePath("../IotFlipDotRotationOfOneDot")
+metadata/_custom_type_script = "uid://ccojiu7ufatl5"
+
+[node name="FlipdotBody" type="MeshInstance3D" parent="." unique_id=636951526]
+material_override = SubResource("StandardMaterial3D_viqdn")
+mesh = ExtResource("6_q3pvf")
+
+[node name="RootRotatingDot" type="Node3D" parent="." unique_id=480058880]
+transform = Transform3D(0.70710677, 3.090862e-08, 0.70710677, -3.090862e-08, 1, -1.28027695e-08, -0.70710677, -1.28027695e-08, 0.70710677, 2.2229624e-10, 0.0071920482, -9.207814e-11)
+
+[node name="AnchorRotatingDot" type="Node3D" parent="RootRotatingDot" unique_id=2019111675]
+transform = Transform3D(0.9396926, 0.34202012, 0, -0.34202012, 0.9396926, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="FlipdotDot" type="MeshInstance3D" parent="RootRotatingDot/AnchorRotatingDot" unique_id=1235474342]
+transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_b44hw")
+mesh = ExtResource("8_p7h5d")
+
+[connection signal="on_rotate_requested_as_boolean" from="." to="Code/IotFlipDotTimedRotationOfOneDot" method="set_as_right_with_boolean"]
+[connection signal="on_set_state_requested_as_boolean" from="." to="Code/IotFlipDotTimedRotationOfOneDot" method="set_without_waiting_to_value"]
+[connection signal="on_set_timer_between_rotation_in_seconds" from="." to="Code/IotFlipDotTimedRotationOfOneDot" method="set_time_to_flip_in_seconds"]
+[connection signal="on_rotation_end" from="Code/IotFlipDotTimedRotationOfOneDot" to="AudioStreamPlayer3D" method="play" binds= [0.0]]
+[connection signal="on_rotation_start" from="Code/IotFlipDotTimedRotationOfOneDot" to="AudioStreamPlayer3D" method="play" binds= [0.0]]
