@@ -6,7 +6,7 @@
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d6c38"]
 albedo_texture = ExtResource("2_yha7y")
 
-[node name="prefab_laser_module" type="Node3D" unique_id=1016990913]
+[node name="LaserModule" type="Node3D" unique_id=1016990913]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=493549837]
 mesh = ExtResource("1_658hu")
